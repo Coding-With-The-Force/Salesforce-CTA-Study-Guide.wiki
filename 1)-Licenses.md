@@ -53,7 +53,7 @@ _**Features Available with Sales Cloud License (bolded items are unique to Sales
 * Email Integration with Outlook
 * All dev tools and process automation tools (does vary based on org edition)
 
-[Complete Breakdown of Features for Sales Cloud by SF Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/DS_SalesCloud_EdCompare.pdf)
+[Complete Breakdown of Features for Sales Cloud License by SF Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/DS_SalesCloud_EdCompare.pdf)
 
 ---
 
@@ -99,7 +99,7 @@ The Service Cloud license should be selected if Service Cloud specific features 
 * Web Services API  
 * All dev tools and process automation tools (does vary based on org edition)
 
-[Complete Breakdown of Features for Service Cloud by SF Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/salesforce-service-cloud-pricing-editions.pdf)
+[Complete Breakdown of Features for Service Cloud License by SF Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/salesforce-service-cloud-pricing-editions.pdf)
 
 ---
 
@@ -134,9 +134,30 @@ This license should basically only be used when users primarily need access to c
 * Reports and Dashboards  
 * Task Management and Activity Feed
 
+[Complete Breakdown of Platform License Features By Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/salesforce-platform-pricing-editions.pdf)
+
 ---
 
 ### [Salesforce Customer Community](https://www.salesforce.com/editions-pricing/experience-cloud/self-service/?d=cta-body-promo-142)
+
+The Customer Community License should be used when you have customer community users that need a login, but do not need access to reports and dashboards, delegated administration and Roles and Advanced Sharing. It's very important to note that these users DO NOT have roles assigned to them, they cannot be added to public groups and they cannot have Sharing Rules made for them. The only you can do for them is use [Sharing Sets](https://help.salesforce.com/articleView?id=sf.networks_setting_light_users.htm&type=5), which are very limited.
+
+Also very important to remember there is a login variety of this license. Depending on the scenario it may be better to choose the login variety (better for low user login probability)
+
+**_Features Available with Customer Community License_**
+
+* Service Objects (Case Object)  
+* Standard Objects ([Complete List of Available Standard Object Shown in this article](https://help.salesforce.com/articleView?id=sf.users_license_types_communities.htm&type=5))
+* Account Object
+* Contact Object
+* Knowledge (Read-Only)
+* Custom Objects (Max of 10)
+* Files  
+* Chatter  
+* Topics and Recommendations
+* Customer Identity Access Management (SSO)
+
+[Complete Breakdown of Customer Community License By Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/datasheets/community-cloud-data-sheet.pdf)
 
 ---
 
