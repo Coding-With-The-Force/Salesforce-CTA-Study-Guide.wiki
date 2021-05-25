@@ -51,6 +51,7 @@ _**Features Available with Sales Cloud License (bolded items are unique to Sales
 * Web Services API
 * Google Apps Integration
 * Email Integration with Outlook
+* All dev tools and process automation tools (does vary based on org edition)
 
 [Complete Breakdown of Features for Sales Cloud by SF Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/DS_SalesCloud_EdCompare.pdf)
 
@@ -96,12 +97,42 @@ The Service Cloud license should be selected if Service Cloud specific features 
 * Email Integration with Outlook  
 * Google Apps Integration  
 * Web Services API  
+* All dev tools and process automation tools (does vary based on org edition)
 
 [Complete Breakdown of Features for Service Cloud by SF Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/salesforce-service-cloud-pricing-editions.pdf)
 
 ---
 
 ### [Salesforce Platform](https://www.salesforce.com/editions-pricing/platform/)
+
+This license should basically only be used when users primarily need access to custom objects only (Can only give access to a maximum of 110 custom objects). It also includes access to Accounts, Contacts, Knowledge (Read-Only), Reports and Dashboards and Tasks. 
+
+**_Features available with Salesforce Platform License_**
+
+* Custom Objects (Maximum of 110)  
+* Flows and Process Builders  
+* Workflow and Approval  
+* Lightning App Builder  
+* AppExchange  
+* Custom Development  
+* Web Services API  
+* Identity for Employees (SSO)  
+* Platform Events  
+* Mobile SDK  
+* Salesforce Mobile App  
+* Chatter  
+* Files  
+* Experience Builder (Experience Cloud)
+* Lightning Console (Console Apps)  
+* Custom Profiles  
+* Custom Page Layouts  
+* Roles and Permissions  
+* Record Type  
+* Account Object  
+* Contact Object  
+* Knowledge (Read-Only)  
+* Reports and Dashboards  
+* Task Management and Activity Feed
 
 ---
 
