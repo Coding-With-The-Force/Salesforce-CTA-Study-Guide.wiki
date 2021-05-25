@@ -36,11 +36,11 @@ _**Features Available with Sales Cloud License (bolded items are unique to Sales
 * _**Collaborative Forecasting**_  
 * _**Forecasting Mobile App**_  
 * _**Custom Opportunity Forecasting Fields**_  
-* _**Enterprise Territory Management **_ 
+* _**Enterprise Territory Management**_ 
 * _**Contracts (Sales Contract Object)**_  
 * Sales Orders (Order Object)  
 * Products and Price Books (PriceBook Object and Product2 Object)  
-* _**Quotes (Quote objects)**_  
+* Quotes (Quote objects)  
 * Reporting and Dashboards  
 * Files  
 * Topics and Recommendations  
@@ -62,8 +62,40 @@ The Service Cloud license should be selected if Service Cloud specific features 
 
 **_Features available with Service Cloud License (bolded items are unique to Service License)_**
 
-* Case Management (Case Object)  
-* Service Console App  
+* Chatter   
+* Salesforce Mobile App  
+* Files  
+* Topics and Recommendations   
+* Case Auto-Assignment  
+* Web-to-Case  
+* Email-to-Case  
+* Case Email Auto-Response  
+* Case Escalation Rules and Queues  
+* Lead Management (Lead Object and basically everything that comes with it)  
+* Contact Management (Contact Object)  
+* Account Management (Account Object)  
+* Service Console Apps  
+* Knowledge (Read Only)  
+* _**Knowledge (Read-Write)**_  
+* _**Omni-Channel Routing (Basic)**_  
+* _**Omni-Channel Supervisor**_  
+* _**Case Milestone Tracker**_  
+* CTI or Lightning Dialer  
+* _**Service Order (Work Order Object)**_  
+* _**Service Contracts (ServiceContract Object and ContractLineItem Object)**_  
+* _**Entitlements (Entitlement Object, Entitlement Processes, etc)**_  
+* _**Social Customer Service (Part of Social Studio Add On)**_  
+* _**Chat (LiveAgent)**_  
+* Next Best Action
+* Help Center (Experience Cloud)
+* _**Work Order Management (Work Order and Employee Work Order Objects)**_  
+* Asset Management and Tracking
+* Reports and Dashboards
+* Opportunity Tracking (Opportunity Object, Quote Object, Product Object, PriceBook Object)
+* Offline Mobile App Access  
+* Email Integration with Outlook  
+* Google Apps Integration  
+* Web Services API  
 
 [Complete Breakdown of Features for Service Cloud by SF Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/salesforce-service-cloud-pricing-editions.pdf)
 
