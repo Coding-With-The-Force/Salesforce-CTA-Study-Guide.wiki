@@ -140,7 +140,7 @@ This license should basically only be used when users primarily need access to c
 
 ### [Salesforce Customer Community](https://www.salesforce.com/editions-pricing/experience-cloud/self-service/?d=cta-body-promo-142)
 
-The Customer Community License should be used when you have customer community users that need a login, but do not need access to reports and dashboards, delegated administration and Roles and Advanced Sharing. It's very important to note that these users DO NOT have roles assigned to them, they cannot be added to public groups and they cannot have Sharing Rules made for them. The only you can do for them is use [Sharing Sets](https://help.salesforce.com/articleView?id=sf.networks_setting_light_users.htm&type=5), which are very limited.
+The Customer Community License should be used when you have customer community users that need a login, but do not need access to reports and dashboards, delegated administration and Roles and Advanced Sharing. It's very important to note that these users DO NOT have roles assigned to them, they cannot be added to public groups and they cannot have Sharing Rules made for them. The only you can do for them is use [Sharing Sets](https://help.salesforce.com/articleView?id=sf.networks_setting_light_users.htm&type=5), which are very limited. This can be used with person accounts.
 
 Also very important to remember there is a login variety of this license. Depending on the scenario it may be better to choose the login variety (better for low user login probability)
 
@@ -157,15 +157,43 @@ Also very important to remember there is a login variety of this license. Depend
 * Topics and Recommendations
 * Customer Identity Access Management (SSO)
 
-[Complete Breakdown of Customer Community License By Org Edition](https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/datasheets/community-cloud-data-sheet.pdf)
+[Complete Breakdown of Customer Community License By Org Edition](https://www.salesforce.com/editions-pricing/experience-cloud/self-service/?d=cta-body-promo-142)
 
 ---
 
 ### [Salesforce Customer Community Plus](https://www.salesforce.com/editions-pricing/experience-cloud/self-service/?d=cta-body-promo-142)
 
+The customer community plus license should be used when community users need access to reports and dashboards and/or need roles and complex sharing that sharing sets can't accommodate. These users can be added to public groups and they can be person accounts. 
+
+Also very important to remember there is a login variety of this license. Depending on the scenario it may be better to choose the login variety (better for low user login probability).
+
+**_Features Available with Customer Community Plus License (that aren't in the normal Customer Community License)_**
+
+* Roles and Advanced Sharing (Sharing Rules)  
+* Delegated Administration ([More Info Here](https://help.salesforce.com/articleView?id=networks_DPUA.htm&type=0))
+* Reports and Dashboards
+* Data Storage (2mb of storage for regular license, 1mb for login license)
+* API Calls/Day (200 for regular license, 10 for login license)
+
+[Complete Breakdown of Customer Community Plus License By Org Edition](https://www.salesforce.com/editions-pricing/experience-cloud/self-service/?d=cta-body-promo-142)
+
 ---
 
 ### [Salesforce Partner Community](https://www.salesforce.com/editions-pricing/experience-cloud/partner-relationship-management/?d=cta-body-promo-143)
+
+Unlike the other two community license (which are B2C) this license should typically be used in B2B customer scenarios. Specifically when B2B users need access to sales data. There are a handful of objects listed below that are only available to Partner license users. These users cannot be person accounts.
+
+**_Features Available with Customer Community Plus License (that aren't in either Customer Community License type)_**
+
+* Access to the Campaign object
+* Access to the Lead object
+* Access to the Opportunity object
+* Access to the Quote object
+* Increase in storage of 5mb per user
+* Market Development Funds
+* Territory Management
+
+[Complete Breakdown of Partner Community License By Org Edition](https://www.salesforce.com/editions-pricing/experience-cloud/partner-relationship-management/?d=cta-body-promo-143)
 
 ---
 
@@ -174,3 +202,5 @@ Also very important to remember there is a login variety of this license. Depend
 There are a ton more licenses, although these are the ones you absolutely must memorize for the exam. For more info on the constantly changing licenses types, [check here](https://www.salesforce.com/editions-pricing/overview/).
 
 [List of all License Types and Add-Ons and their costs](https://www.salesforce.com/content/dam/web/en_us/www/documents/pricing/all-add-ons.pdf)
+
+[Breakdown of Community Licenses](https://help.salesforce.com/articleView?id=users_license_types_communities.htm&type=0)
