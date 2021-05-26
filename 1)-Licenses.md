@@ -192,7 +192,7 @@ Also very important to remember there is a login variety of this license. Depend
 * Access to the Opportunity object
 * Access to the Quote object
 * Increase in storage of 5mb per user for regular licenses
-* Market Development Funds
+* [Market Development Funds](https://help.salesforce.com/articleView?id=sf.networks_market_dev_funds_intro.htm&type=5)
 * Territory Management
 
 [Complete Breakdown of Partner Community License By Org Edition](https://www.salesforce.com/editions-pricing/experience-cloud/partner-relationship-management/?d=cta-body-promo-143)
