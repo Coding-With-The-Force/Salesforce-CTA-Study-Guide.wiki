@@ -28,8 +28,8 @@ _**Features Available with Sales Cloud License (bolded items are unique to Sales
 * Customizable Sales Process (Paths)  
 * Task Management, Activity Feed  
 * Person Accounts  
-* _**Sales Console Apps**_   
-* _**Sales Teams (Account Teams and Opportunity Teams)**_  
+* Sales Console Apps   
+* Sales Teams (Account Teams and Opportunity Teams)  
 * Calendar All (Ability to create calendars on any object)  
 * Salesforce Mobile App  
 * Full Offline Mobile Functionality  
