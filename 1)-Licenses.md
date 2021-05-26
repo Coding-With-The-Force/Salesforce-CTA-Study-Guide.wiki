@@ -183,13 +183,15 @@ Also very important to remember there is a login variety of this license. Depend
 
 Unlike the other two community license (which are B2C) this license should typically be used in B2B customer scenarios. Specifically when B2B users need access to sales data. There are a handful of objects listed below that are only available to Partner license users. These users cannot be person accounts.
 
-**_Features Available with Customer Community Plus License (that aren't in either Customer Community License type)_**
+Also very important to remember there is a login variety of this license. Depending on the scenario it may be better to choose the login variety (better for low user login probability).
+
+**_Features Available with Partner Community License (that aren't in either Customer Community License type)_**
 
 * Access to the Campaign object
 * Access to the Lead object
 * Access to the Opportunity object
 * Access to the Quote object
-* Increase in storage of 5mb per user
+* Increase in storage of 5mb per user for regular licenses
 * Market Development Funds
 * Territory Management
 
