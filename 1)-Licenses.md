@@ -1,6 +1,6 @@
 # Licenses
 
-This page houses all information on the licenses that need to be memorized for the CTA Board and examples of how to present them in the actors and licenses diagram. THESE ARE NOT THE LICENSCES YOU ACTUALLY APPLY TO USERS! They are the marketing licenses. There are nine major license types Sales Cloud, Service Cloud, Salesforce Platform, Salesforce Customer Community, Salesforce Customer Community Plus, Salesforce Partner Community, Tableau CRM, Marketing Cloud and Pardot. The last three are less likely to be on the exam but do have the potential to be called out depending on your solutions needs.
+This page houses all information on the licenses that need to be memorized for the CTA Board and examples of how to present them in the actors and licenses diagram. THESE ARE NOT THE LICENSCES YOU ACTUALLY APPLY TO USERS! They are the marketing licenses. There are nine major license types Sales Cloud, Service Cloud, Salesforce Platform, Salesforce Customer Community, Salesforce Customer Community Plus, Salesforce Partner Community, [Tableau CRM](https://www.salesforce.com/editions-pricing/crm-analytics/?d=cta-body-promo-299), [Marketing Cloud and Pardot](https://www.salesforce.com/editions-pricing/marketing-cloud/). The last three are less likely to be on the exam but do have the potential to be called out depending on your solutions needs.
 
 ---
 
