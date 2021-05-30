@@ -19,6 +19,14 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 ### Key IAM Terms
 
+**_Identity_** - This is pretty straightforward. Identity if the unique identifier you use to identify a user in your system. Typically this is some kind of unique key like an employee id, a user name or an email. The users identity should determine who they are in the system and the rights they have as a user in the system.  
+
+**_Authentication_** - Authentication is the act of verifying a user is who they say they are. This is normally done by having the user enter a password but it could include things like having the user use an id card, fingerprint scan, facial recognition scan, etc.  
+
+**_Authorization_** -  Authorization is what happens after a user has been authenticated. It is the act of determining what rights a user has in a given system (Can they access Opportunities, Cases, fields on specific objects, etc). It is critical to ensure you design authorization rights with the [principle of least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege) in mind, not just for the CTA Board, but in general.  
+
+**_Identity Store_** - This is a database or system that is used to hold information about the users that a system is using. This information could be emails, name, numbers, etc as well as the information necessary to authenticate a user. This is typically something like an LDAP or Microsoft Active Directory (both linked above). 
+
 ---
 
 ### Common IAM Standards
