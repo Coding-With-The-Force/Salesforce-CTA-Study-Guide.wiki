@@ -47,18 +47,18 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 ---
 
-### Common IAM Standards
+### Common IAM Standards/Protocols
 
-**_What are IAM Standards_** - 
-
-
-**_Security Assertion Markup Language (SAML)_** -  
+**_What are IAM Standards/Protocols_** - The various way data is exchanged between an identity provider and service provider. These protocols are things like SAML, OAuth and OpenID Connect. Using one of these standards to exchange data not only saves time when developing a solution but ensures your authentication mechanisms are secure, scalable and compliant. DO NOT DEVIATE FROM THESE STANDARDS AT A CTA BOARD!
 
 
-**_Open Authorization (OAuth)_** -
+**_Security Assertion Markup Language (SAML)_** -  SAML is an XML based protocol that can be used for both authorization and authentication purposes. SAML Assertions are signed using XML Signature Wrapping which is a form of digital signature. Verifying a this digital signature requires access to a public key (typically a digital certificate). This digital certificate establishes trust between the IdP and SP. The IdP normally generates this certificate and it gets uploaded to the SP to be used to verify SAML assertions sent by the IdP. **SAML is most often used for SSO and, ideally, should not be used for mobile phones, javascript and API's.**
 
 
-**_OpenID Connect_** -
+**_Open Authorization (OAuth)_** - 
+
+
+**_OpenID Connect_** - **OpenID Connect is most commonly leveraged for signing in using credentials from a social media platform like Facebook, Twitter, etc. OpenID Connect is leveraged by [Salesforce's Social Sign On](https://developer.salesforce.com/docs/atlas.en-us.externalidentityImplGuide.meta/externalidentityImplGuide/external_identity_social_sign_on.htm). That being said it can also be leveraged for SSO purposes in general but it is unlikely to be used in that way for the CTA Board.**
 
 
 **_Kerberos_** -
