@@ -25,7 +25,13 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 **_Authorization_** -  Authorization is what happens after a user has been authenticated. It is the act of determining what rights a user has in a given system (Can they access Opportunities, Cases, fields on specific objects, etc). It is critical to ensure you design authorization rights with the [principle of least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege) in mind, not just for the CTA Board, but in general.  
 
-**_Identity Store_** - This is a database or system that is used to hold information about the users that a system is using. This information could be emails, name, numbers, etc as well as the information necessary to authenticate a user. This is typically something like an LDAP or Microsoft Active Directory (both linked above). 
+**_Identity Store_** - This is a database or system that is used to hold information about the users that a system is using. This information could be emails, name, numbers, etc as well as the information necessary to authenticate a user. This is typically something like an LDAP or Microsoft Active Directory (both linked above).  
+
+**_Identity Provider (IDP)_** - The system that manages the identities for users. IdP's normally allow you to create, update and maintain identity info for users. It provides authentication services for multiple applications. The primary difference between IdP's and Identity Stores is that IdP's do not need to maintain the data used for authentication (passwords, etc). They can connect to an identity store and have it manage that instead. The IdP then just becomes a layer on top of the Identity Store that allows you to standardize the authentication processes and user experience for authentication (Think loggin in everywhere with Okta, but Okta reaches back to Microsoft AD to authenticate a users identity). It's worth noting that Salesforce can be your IdP for other system (though it is limited), it can connect to a Microsoft AD Identity store using [Identity Connect](https://developer.salesforce.com/docs/atlas.en-us.identityImplGuide.meta/identityImplGuide/identity_id_connect.htm) or your could connect to an LDAP using [Mulesoft as described here](https://cloudwaveinc.com/case-study-salesforce-user-provisioning/) or a more custom solution like [Salesforce2Ldap](http://abcalderon3.github.io/Salesforce2Ldap/) (for the CTA always pick Mulesoft options if asked)
+
+**__**
+
+ 
 
 ---
 
