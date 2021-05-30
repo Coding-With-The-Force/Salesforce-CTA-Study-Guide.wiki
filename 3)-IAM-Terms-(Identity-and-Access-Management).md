@@ -10,7 +10,7 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 ### The key elements of an IAM Solution
 
-1) _**An Identity Repository**_ - A place or system that keeps the personal details of each user. (Something like an [LDAP](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol) or [AD](https://en.wikipedia.org/wiki/Active_Directory))  
+1) _**An Identity Repository**_ - A place or system that keeps the personal details of each user. (Something like an [LDAP](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol) accessible service or database like [AD](https://en.wikipedia.org/wiki/Active_Directory))  
 2) **_A Management Toolbox_** - To manage, edit, add, and delete the data in the identity repo. (Something like [Okta](https://www.okta.com/?utm_campaign=search_google_amer_us_ao_it_branded-okta_exact&utm_source=google&utm_medium=cpc&utm_term=okta&utm_page={url}&gclid=Cj0KCQjw78yFBhCZARIsAOxgSx2-msppSxu-cpO0QgJlqtpFZFUFBCMjEreP3gWGVOuaNXOzSywm2wkaArlgEALw_wcB))   
 3) **_A Monitoring Platform_** - A continuous monitoring solution to log user activities and storing it in an audit log (Something like [Salesforce Shield Event Monitoring](https://trailhead.salesforce.com/en/content/learn/modules/event_monitoring/event_monitoring_intro).  
 4) _**A Policy Enforcer**_ - To regulate and enforce the users access in the system.  
@@ -25,9 +25,9 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 **_Authorization_** -  Authorization is what happens after a user has been authenticated. It is the act of determining what rights a user has in a given system (Can they access Opportunities, Cases, fields on specific objects, etc). It is critical to ensure you design authorization rights with the [principle of least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege) in mind, not just for the CTA Board, but in general.  
 
-**_Identity Store_** - This is a database or system that is used to hold information about the users that a system is using. This information could be emails, name, numbers, etc as well as the information necessary to authenticate a user. This is typically something like an LDAP or Microsoft Active Directory (both linked above).  
+**_Identity Store_** - This is a database or system that is used to hold information about the users that a system is using. This information could be emails, name, numbers, etc as well as the information necessary to authenticate a user. This is typically something like Microsoft Active Directory.  
 
-**_Identity Provider (IdP)_** - The system that manages the identities for users. IdP's normally allow you to create, update and maintain identity info for users. It provides authentication services for multiple applications. The primary difference between IdP's and Identity Stores is that IdP's do not need to maintain the data used for authentication (passwords, etc). They can connect to an identity store and have it manage that instead. The IdP then just becomes a layer on top of the Identity Store that allows you to standardize the authentication processes and user experience for authentication (Think loggin in everywhere with Okta, but Okta reaches back to Microsoft AD to authenticate a users identity). It's worth noting that [Salesforce can be your IdP for other systems](https://help.salesforce.com/articleView?id=sf.sso_sfdc_idp_parent.htm&type=5) (though it is limited), it can connect to a Microsoft AD Identity store using [Identity Connect](https://developer.salesforce.com/docs/atlas.en-us.identityImplGuide.meta/identityImplGuide/identity_id_connect.htm) or your could connect to an LDAP using [Mulesoft as described here](https://cloudwaveinc.com/case-study-salesforce-user-provisioning/) or a more custom solution like [Salesforce2Ldap](http://abcalderon3.github.io/Salesforce2Ldap/) (for the CTA always pick Mulesoft options if asked). 
+**_Identity Provider (IdP)_** - The system that manages the identities for users. IdP's normally allow you to create, update and maintain identity info for users. It provides authentication services for multiple applications. The primary difference between IdP's and Identity Stores is that IdP's do not need to maintain the data used for authentication (passwords, etc). They can connect to an identity store and have it manage that instead. The IdP then just becomes a layer on top of the Identity Store that allows you to standardize the authentication processes and user experience for authentication (Think loggin in everywhere with Okta, but Okta reaches back to Microsoft AD to authenticate a users identity). It's worth noting that [Salesforce can be your IdP for other systems](https://help.salesforce.com/articleView?id=sf.sso_sfdc_idp_parent.htm&type=5) (though it is limited), it can connect to a Microsoft AD Identity store using [Identity Connect](https://developer.salesforce.com/docs/atlas.en-us.identityImplGuide.meta/identityImplGuide/identity_id_connect.htm) or your could connect to an LDAP accessible [directory service](https://www.youtube.com/watch?v=wtcDqIYfolQ&ab_channel=ForgeRock) or database using [Mulesoft as described here](https://cloudwaveinc.com/case-study-salesforce-user-provisioning/) or a more custom solution like [Salesforce2Ldap](http://abcalderon3.github.io/Salesforce2Ldap/) (for the CTA always pick Mulesoft options if asked). 
 
 **_Service Provider (SP)_** - Service providers are the platforms that actually provide the services/functionality a user is typically using an IdP to login to. So for instance if a user was using Okta to login (IdP) to Salesforce, Salesforce would be the Service Provider (SP). Service Providers have their own user databases typically that determines user permissions (or authorizations) to perform specific operations in the system. The link from the users IdP credentials and the SP credentials is normally provided by Single Sign On (SSO) which we go over below.
 
@@ -35,13 +35,37 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 **_Multi-Factor Authentication (MFA)_** - Multi-Factor authentication is the process that forces a user to verify their identity in three or more ways. For example, using a password to login (something you know) and then being asked to authenticate using a password sent via text to your mobile phone (something you have) and then having something scan your fingerprint (something you possess). A lighter weight version of MFA is 2FA (two factor authentication). This is a bit simpler, where you have a user authenticate using a password and then send them a one time code via text or email to complete the login. MFA is typically managed by your Identity Provider (IdP).
 
-**_User Provisioning and Deprovisioning_** - 
+**_User Provisioning and Deprovisioning_** - Pretty simple, this is the act of adding or removing a user from an identity store/repo. 
 
- 
+**_Role-Based Access (RBA)_** - Role based access effectively controls a users access to different functionalities in different systems. This is normally managed by an IdP or Identity Store. These systems normally have something called Role Based Access Control (RBAC) or Group Memberships. You apply these roles to your users (for example Salesforce - Sales User) and when a user is provisioned in the Service Provider (by a middleware connector or pre-built mechanism) by the IdP they are given a role in the SP that mirrors their role (or group) in the IdP.  
+
+**_Identity as a Service (IDaaS)_** - These are products like Okta that offer identity products in a Software as a service manner.
+
+**_LDAP (Lightweight Directory Access Protocol)_** - LDAP is a protocol that was designed to provide a standardized mechanism in which to interact data stored in a hierarchical data structure. It is the communication language used to communicate with other [directory services servers](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/ldap/what-is-a-directory-service).  
+
+**_Service User and Context User Authentication_** - Service user is a single integration user that is used to authenticate every user reaching out to the system in the same way. This is detrimental to the principle of least privilege. Context user is authenticating each user individually with the other system. This methodology allows for a more fine tuned approach to giving the user only the access/privileges they should have.
 
 ---
 
 ### Common IAM Standards
+
+**_What are IAM Standards_** - 
+
+
+**_Security Assertion Markup Language (SAML)_** -  
+
+
+**_Open Authorization (OAuth)_** -
+
+
+**_OpenID Connect_** -
+
+
+**_Kerberos_** -
+
+---
+
+### Token Types
 
 ---
 
