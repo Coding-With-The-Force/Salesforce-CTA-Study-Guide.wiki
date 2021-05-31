@@ -119,3 +119,9 @@ _The steps in this flow are as follows:_
 9) The SP receives the assertion and validates it using the IdP's public key/cert. The user is authenticated and a session token for the SP is stored in a cookie in the browser. The user is then redirected to the page on the SP specified in the RelayState param.
 
 ![SAML SP-Initiated Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/SP-Initiated%20SAML%20Flow.png?raw=true)
+
+---
+
+_**OAuth 2.0 and OpenId Connect Flows**_ - Since OpenId Connect has been built as a layer on top of OAuth most of the flows are shared between them (though there are some differences). There are 7 different flows to memorize for these two protocols, we'll go over each of them and some key terms below. 
+
+
