@@ -102,4 +102,18 @@ _The steps in this flow are as follows:_
 
 ![SAML IdP-Initiated Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/IdP%20Initiated%20SAML%20Flow.png?raw=true)
   
+---
 
+**_SAML SP-Initiated Flow_** - This flow is typically used when an organization has a login link for the IdP on the SP's home page, when a user uses a bookmark to traverse to the SP's homepage, tries to access the SP from a direct link in an email, etc, etc. Basically when the user tries to traverse to the homepage of an SP without going through the IdP first. 
+
+_The steps in this flow are as follows:_   
+
+1) The user visits the homepage of the SP directly.  
+2) The SP checks for an existing and valid session token stored in a cookie associated with the SP's domain.  
+3) If there is no valid cookie for the SP, the user is redirected to the IdP via the browser with a SAML assertion request. The target url (SP url) is passed in a parameter called RelayState. The RelayState helps redirect the user to the proper place after logging in with the IdP.  
+4) User redirected to the IdP with RelayState param.  
+5) The IdP checks for an existing and valid session token stored in a cookie associated with the IdP's domain.  
+6) If there is no cookie, the user is asked to login with the IdP.  
+7) After the user logs in successfully a SAML assertion will be created and signed with the IdP private key/cert.  
+8) A SAML assertion is sent to the SP via the browser along with RelayState.  
+9) The SP receives the assertion and validates it using the IdP's public key/cert. The user is authenticated and a session token for the SP is stored in a cookie in the browser. The user is then redirected to the page on the SP specified in the RelayState param.
