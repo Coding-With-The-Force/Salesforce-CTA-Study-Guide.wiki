@@ -71,6 +71,10 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 **_Refresh Tokens_** - This is also a token type for OAuth and OpenId Connect. 
 
+**_ID Token_** - This is a token only used by OpenId Connect.
+
+**_JWT Token_** - 
+
 ---
 
 ### The Key Authentication Flows for Each Standard
