@@ -69,11 +69,22 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 **_Access Tokens_** - This is a token used in OAuth and OpenId Connect. This is the token sent at the end of the authentication and is used by the requesting client server to get access to resources on the resource server. A copy of this token is stored on the resource server for the longevity of the tokens existence, which is how it is verified.
 
-**_Refresh Tokens_** - This is also a token type for OAuth and OpenId Connect. 
+**_Refresh Tokens_** - This is also a token type for OAuth and OpenId Connect. Refresh tokens are issued for clients in specific use cases. The refresh token normally lasts longer than an access token and can sometimes be set to never expire. The refresh token should be stored by the client server and used to get new token whenever needed. Most mobile phone applications utilize refresh tokens to login/connect to the resource server. That's why you often only login once on mobile apps. Refresh tokens don't really replace access tokens, they are just an additional token to retrieve a new access token when the old one has expired. They prevent users from needing to login over and over. 
 
-**_ID Token_** - This is a token only used by OpenId Connect.
+**_ID Token_** - This is a token only used by OpenId Connect. The ID Token is sent by the client to the resource server to actually verify the identity of the individual user sending the request for access. 
 
-**_JWT Token_** - 
+**_[JWT (JSON Web Token)](https://www.youtube.com/watch?v=7Q17ubqLfaM&ab_channel=WebDevSimplified)_** - JWT is a standard to format data that can be used to assert the identity of a party to other parties. JWT's can either be signed tokens called JWS's (JSON Web Signature) or encrypted tokens called JWE's(JSON Web Encryption). The most common variety are JWS's, most JWT's are signed. JWT's consist of three main parts after being decoded: a header, a payload and a signature. More info on this in the linked video and page 118 of the Becoming a CTA Book.
+
+**_Session Token_** - 
+
+
+**_Authorization Code_** -  
+
+
+**_SAML Assertion_** - 
+
+
+**_Salesforce Security Token_** - 
 
 ---
 
