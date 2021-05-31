@@ -75,17 +75,18 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 **_[JWT (JSON Web Token)](https://www.youtube.com/watch?v=7Q17ubqLfaM&ab_channel=WebDevSimplified)_** - JWT is a standard to format data that can be used to assert the identity of a party to other parties. JWT's can either be signed tokens called JWS's (JSON Web Signature) or encrypted tokens called JWE's(JSON Web Encryption). The most common variety are JWS's, most JWT's are signed. JWT's consist of three main parts after being decoded: a header, a payload and a signature. More info on this in the linked video and page 118 of the Becoming a CTA Book.
 
-**_Session Token_** - 
+**_Session Token (Session Id)_** - A session token is a unique string (that is normally hashed) that represents a login session for a user. Session tokens are normally stored in the browser cache and destroyed when a user logs out. 
 
 
-**_Authorization Code_** -  
+**_Authorization Code_** - This token type is only used in one OAuth and OpenId Connect flow (the web-server flow). It is created by the auth server and returned (via the browser) back to the client application. The client then sends this back to the auth server in exchange for an access and potentially a refresh token as well.   
 
 
-**_SAML Assertion_** - 
-
-
-**_Salesforce Security Token_** - 
+**_SAML Assertion_** - SAML assertions (like JWT) can be used to authenticate an individual user to a resource server. They contain user identity info, issue time and expiration time.
 
 ---
 
 ### The Key Authentication Flows for Each Standard
+
+**_SAML Flows_** - SAML has three main flows. IdP-Initiated, SP-Initiated and SAML Bearer assertion flow.
+
+**_SAML IdP-Initiated Flow_**
