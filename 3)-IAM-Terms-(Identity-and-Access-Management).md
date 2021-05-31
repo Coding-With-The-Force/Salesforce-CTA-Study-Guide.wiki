@@ -55,17 +55,21 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 **_Security Assertion Markup Language (SAML)_** -  SAML is an XML based protocol that can be used for both authorization and authentication purposes. SAML Assertions are signed using XML Signature Wrapping which is a form of digital signature. Verifying a this digital signature requires access to a public key (typically a digital certificate). This digital certificate establishes trust between the IdP and SP. The IdP normally generates this certificate and it gets uploaded to the SP to be used to verify SAML assertions sent by the IdP. **SAML is most often used for SSO and, ideally, should not be used for mobile phones, javascript and API's.**
 
 
-**_Open Authorization (OAuth)_** - 
+**_Open Authorization (OAuth)_** - OAuth was created and is used for access delegation (secure delegated access) between a client (basically any connecting application) and a resource server (server being connected to to view or alter data) on behalf of a user. This allows a user to connect to another server without needing to authenticate with that server. Instead a token is used that is issued by an IdP that informs the resource server what the connecting client application is allowed to do. 
 
 
-**_OpenID Connect_** - **OpenID Connect is most commonly leveraged for signing in using credentials from a social media platform like Facebook, Twitter, etc. OpenID Connect is leveraged by [Salesforce's Social Sign On](https://developer.salesforce.com/docs/atlas.en-us.externalidentityImplGuide.meta/externalidentityImplGuide/external_identity_social_sign_on.htm). That being said it can also be leveraged for SSO purposes in general but it is unlikely to be used in that way for the CTA Board.**
+**_OpenID Connect_** - [OpenID Connect is based on OAuth 2.0](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc) but is designed for a different purpose. It adds additional functionality on top of OAuth, the most important addition is the additional ID token (This Id is a JWT) that gets generated that contains information about the user and information about the connecting client server. There can also be custom attributes in this ID token. The ID Token can help verify the identity of the individual the token was issued to. This ID Token is digitally signed by its issuing IdP making it easy to validate and determine whether it is legitimate. **OpenID Connect is most commonly leveraged for signing in using credentials from a social media platform like Facebook, Twitter, etc. OpenID Connect is leveraged by [Salesforce's Social Sign On](https://developer.salesforce.com/docs/atlas.en-us.externalidentityImplGuide.meta/externalidentityImplGuide/external_identity_social_sign_on.htm). That being said it can also be leveraged for SSO purposes in general but it is unlikely to be used in that way for the CTA Board.**
 
 
-**_Kerberos_** -
+**_[Kerberos](https://www.youtube.com/watch?v=5N242XcKAsM&ab_channel=DestinationCertification)_** - Kerberos is an authentication protocol that allows you to access services across a network using a ticket distribution center. This is effectively an inside the corporate network SSO protocol.  When a user wants to access a service, behind the scenes they connect to the ticket distribution center that authenticates the user and sends them back a ticket granting ticket (TGT). That TGT then gets sent to the Ticket Granting Server (TGS) which decrypts the TGT and sends back a Service Ticket. The service ticket then gets sent to the Service to authenticate the user. The Service server then informs the user that they were successfully identified. 
 
 ---
 
 ### Token Types
+
+**_Access Tokens_** - This is a token used in OAuth and OpenId Connect. This is the token sent at the end of the authentication and is used by the requesting client server to get access to resources on the resource server. A copy of this token is stored on the resource server for the longevity of the tokens existence, which is how it is verified.
+
+**_Refresh Tokens_** - This is also a token type for OAuth and OpenId Connect. 
 
 ---
 
