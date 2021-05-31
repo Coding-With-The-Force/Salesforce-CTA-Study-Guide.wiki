@@ -91,7 +91,7 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 **_SAML IdP-Initiated Flow_** - This flow is typically used when an organization has an IdP with a home page/application page for their employees to access all applications (service providers).
 
-_The steps in this flow are as follows: _   
+_The steps in this flow are as follows:_   
 1) The user visits the IdP login/home page.  
 2) The home page will check whether the user is authenticated by checking if there is a stored cookie for the IdP domain with a valid session token. If there is no session token the user will see a login page.  
 3) The user logs in using their username, password and whatever MFA junk they need to do. They are then redirected to the IdP home page.  
