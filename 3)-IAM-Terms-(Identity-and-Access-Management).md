@@ -117,3 +117,5 @@ _The steps in this flow are as follows:_
 7) After the user logs in successfully a SAML assertion will be created and signed with the IdP private key/cert.  
 8) A SAML assertion is sent to the SP via the browser along with RelayState.  
 9) The SP receives the assertion and validates it using the IdP's public key/cert. The user is authenticated and a session token for the SP is stored in a cookie in the browser. The user is then redirected to the page on the SP specified in the RelayState param.
+
+![SAML SP-Initiated Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/SP-Initiated%20SAML%20Flow.png?raw=true)
