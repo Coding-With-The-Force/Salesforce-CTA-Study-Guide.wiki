@@ -89,4 +89,14 @@ IAM or Identity and Access Management is the process of defining the tools, proc
 
 **_SAML Flows_** - SAML has three main flows. IdP-Initiated, SP-Initiated and SAML Bearer assertion flow.
 
-**_SAML IdP-Initiated Flow_**
+**_SAML IdP-Initiated Flow_** - This flow is typically used when an organization has an IdP with a home page/application page for their employees to access all applications (service providers).
+
+_The steps in this flow are as follows: _   
+1) The user visits the IdP login/home page.  
+2) The home page will check whether the user is authenticated by checking if there is a stored cookie for the IdP domain with a valid session token. If there is no session token the user will see a login page.  
+3) The user logs in using their username, password and whatever MFA junk they need to do. They are then redirected to the IdP home page.  
+4) The user sees a list of links on the home page to difference service providers, they then click one of those links.  
+5) The IdP generates a SAML assertion signed with the IdP's private key/cert.  
+6) The assertion is sent via the browser to the SP.  
+7) The SP receives the SAML assertion validates it using the IdPs public key/cert. The user is authenticated and a session token for the specific service provider is created and saved in a browser cookie. The user is redirected to the SP Home page.   
+
