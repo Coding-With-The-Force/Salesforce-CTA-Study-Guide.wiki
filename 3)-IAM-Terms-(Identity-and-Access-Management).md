@@ -98,5 +98,8 @@ _The steps in this flow are as follows:_
 4) The user sees a list of links on the home page to difference service providers, they then click one of those links.  
 5) The IdP generates a SAML assertion signed with the IdP's private key/cert.  
 6) The assertion is sent via the browser to the SP.  
-7) The SP receives the SAML assertion validates it using the IdPs public key/cert. The user is authenticated and a session token for the specific service provider is created and saved in a browser cookie. The user is redirected to the SP Home page.   
+7) The SP receives the SAML assertion validates it using the IdPs public key/cert. The user is authenticated and a session token for the specific service provider is created and saved in a browser cookie. The user is redirected to the SP Home page. 
+
+![SAML IdP-Initiated Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/IdP%20Initiated%20SAML%20Flow.png?raw=true)
+  
 
