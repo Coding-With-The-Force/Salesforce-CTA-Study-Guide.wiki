@@ -122,7 +122,7 @@ _The steps in this flow are as follows:_
 
 ---
 
-_**OAuth 2.0 and OpenId Connect Flows**_ - Since OpenId Connect has been built as a layer on top of OAuth most of the flows are shared between them (though there are some differences). There are 7 different flows to memorize for these two protocols, we'll go over each of them and some key terms below.
+### OAuth 2.0 and OpenId Connect Flows - Since OpenId Connect has been built as a layer on top of OAuth most of the flows are shared between them (though there are some differences). There are 7 different flows to memorize for these two protocols, we'll go over each of them and some key terms below.
 
 **_Key Terms:_**
 
@@ -136,6 +136,7 @@ _**OAuth 2.0 and OpenId Connect Flows**_ - Since OpenId Connect has been built a
 
 **_Client Secret/Consumer Secret_** - This key is a confidential unique key that the client app should never expose to the user or any external entities aside from the auth server. The auth server generates this secret when the client application is registered with the auth server (again think [connected apps](https://help.salesforce.com/articleView?id=sf.connected_app_overview.htm&type=5)).  
 
+---
 
 **_[Web Server Flow (Auth-Code Flow)](https://youtu.be/8LOKZDq1n8g?t=579)_** - This flow is typically used when a website is trying to access resources from a resource server on behalf of the user. There is one requirement to use this flow, the client server making the connected to the resource server needs a secure way to store the client secret value. The client secret should only ever be used when communicating directly with the auth server. If there is no way to secure the client secret, then this flow shouldn't be used. This flow will eventually grant the client an access token (and potentially a refresh token) to access data on its servers.  
 
