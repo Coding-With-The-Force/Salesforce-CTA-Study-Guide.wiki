@@ -122,6 +122,24 @@ _The steps in this flow are as follows:_
 
 ---
 
-_**OAuth 2.0 and OpenId Connect Flows**_ - Since OpenId Connect has been built as a layer on top of OAuth most of the flows are shared between them (though there are some differences). There are 7 different flows to memorize for these two protocols, we'll go over each of them and some key terms below. 
+_**OAuth 2.0 and OpenId Connect Flows**_ - Since OpenId Connect has been built as a layer on top of OAuth most of the flows are shared between them (though there are some differences). There are 7 different flows to memorize for these two protocols, we'll go over each of them and some key terms below.
+
+**_Key Terms:_**
+
+**_Client Application_** - An application that is trying to access resources on a resource server. Basically, the application making a request for data on another server.  
+
+**_Authorization Server_** - The auth server grants the right authorization to the logged in user. Essentially this is the server that grants the rights to access data on the resource server.  
+
+**_Resource Server_** - This is the server with the data/resources that the client application would like to access on behalf of the user.  
+
+**_Client Id/Consumer Id_** - A unique id given for the client application to utilize. The auth server generates this value for a specific client app after registering it with the auth server (think [connected apps](https://help.salesforce.com/articleView?id=sf.connected_app_overview.htm&type=5) in Salesforce).  
+
+**_Client Secret/Consumer Secret_** - This key is a confidential unique key that the client app should never expose to the user or any external entities aside from the auth server. The auth server generates this secret when the client application is registered with the auth server (again think [connected apps](https://help.salesforce.com/articleView?id=sf.connected_app_overview.htm&type=5)).  
+
+
+**_[Web Server Flow (Auth-Code Flow)](https://youtu.be/8LOKZDq1n8g?t=579)_** - This flow is typically used when a website is trying to access resources from a resource server on behalf of the user. There is one requirement to use this flow, the client server making the connected to the resource server needs a secure way to store the client secret value. The client secret should only ever be used when communicating directly with the auth server. If there is no way to secure the client secret, then this flow shouldn't be used. This flow will eventually grant the client an access token (and potentially a refresh token) to access data on its servers.  
+
+
+   
 
 
