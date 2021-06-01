@@ -157,6 +157,7 @@ _The steps for the Web Server Flow are as follows (More detail on page 129 of Be
 11) The client app receives the access token and uses it to request the resources it needs from the resource server.  
 12) The resources server responds by sending back the requested resource.  
 
+![Web Server Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/Web%20Server%20Flow.png?raw=true)
 
    
 
