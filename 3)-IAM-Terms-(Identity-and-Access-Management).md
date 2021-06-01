@@ -159,6 +159,23 @@ _The steps for the Web Server Flow are as follows (More detail on page 129 of Be
 
 ![Web Server Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/Web%20Server%20Flow.png?raw=true)
 
-   
+---
+
+**_Refresh Token Flow_** -
+
+
+**_User Agent Flow_** - 
+
+
+**_JWT Bearer Flow_** - 
+
+
+**_The Device Flow_** -
+
+
+**_The Asset Token Flow_** -  
+
+
+**_The Username-Password Flow_** -    
 
 
