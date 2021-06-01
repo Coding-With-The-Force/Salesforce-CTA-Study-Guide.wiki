@@ -122,7 +122,9 @@ _The steps in this flow are as follows:_
 
 ---
 
-### OAuth 2.0 and OpenId Connect Flows - Since OpenId Connect has been built as a layer on top of OAuth most of the flows are shared between them (though there are some differences). There are 7 different flows to memorize for these two protocols, we'll go over each of them and some key terms below.
+### OAuth 2.0 and OpenId Connect Flows
+
+Since OpenId Connect has been built as a layer on top of OAuth most of the flows are shared between them (though there are some differences). There are 7 different flows to memorize for these two protocols, we'll go over each of them and some key terms below.
 
 **_Key Terms:_**
 
