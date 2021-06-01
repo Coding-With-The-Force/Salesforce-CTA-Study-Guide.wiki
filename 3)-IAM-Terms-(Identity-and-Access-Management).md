@@ -140,7 +140,22 @@ Since OpenId Connect has been built as a layer on top of OAuth most of the flows
 
 ---
 
-**_[Web Server Flow (Auth-Code Flow)](https://youtu.be/8LOKZDq1n8g?t=579)_** - This flow is typically used when a website is trying to access resources from a resource server on behalf of the user. There is one requirement to use this flow, the client server making the connected to the resource server needs a secure way to store the client secret value. The client secret should only ever be used when communicating directly with the auth server. If there is no way to secure the client secret, then this flow shouldn't be used. This flow will eventually grant the client an access token (and potentially a refresh token) to access data on its servers.  
+**_[Web Server Flow (Auth-Code Flow)](https://youtu.be/8LOKZDq1n8g?t=579)_** - This flow is typically used when a website is trying to access resources from a resource server on behalf of the user. There is one requirement to use this flow, the client server making the connected to the resource server needs a secure way to store the client secret value. The client secret should only ever be used when communicating directly with the auth server. If there is no way to secure the client secret, then this flow shouldn't be used. This flow will eventually grant the client an access token (and potentially a refresh token) to access data on its servers. 
+
+_The steps for the Web Server Flow are as follows (More detail on page 129 of Becoming a CTA Book):_  
+
+1) The user visits the client application (basically they visit a website) that they have already logged in to. At some point the user travels to a page that needs to access data from a resources server to display data to the user.  
+2) The client application checks for an existing and valid access token or refresh token for the current user and the resource server it needs to access.  
+3) If no access or refresh token is found by the client application, the client app starts the authorization process by sending an OAuth Request. The client app redirects via the browser to the target authorization endpoint and passes it some parameters.  
+4) The authorization request built in step three is sent to the authorization server.  
+5) The auth server checks for an existing and valid session token stored in a cookie associated with its domain.  
+6) If no session token is found the user is presented with a login screen served by the auth server. Once the user logs in the user will be presented with a screen asking for approval to allow the client app to access specific data (the scopes you would pass as parameters in step 3) on the resource server.  
+7) If the user accepts the client app accessing data in step 6, the user is authenticated and an authorization code is generated.    
+8) The auth code is sent to the client app via the browser to the redirect_uri (another parameter you would specify in step 3).  
+9) The client app sends this auth code to the authorization server to generate an access token.  
+10) The auth server receives the POST request the client app sent with the auth code and issues the access token the client app needs.   
+11) The client app receives the access token and uses it to request the resources it needs from the resource server.  
+12) The resources server responds by sending back the requested resource.  
 
 
    
