@@ -163,9 +163,31 @@ _The steps for the Web Server Flow are as follows (More detail on page 129 of Be
 
 **_Refresh Token Flow_** -
 
+The Refresh Token flow is used to get a new access token using a refresh token. 
 
-**_User Agent Flow_** - 
+---
 
+**_User Agent Flow (Implicit Flow)_** -  
+
+This flow is less secure than the web server flow and is primarily used for client apps that are unable to provide secure storage for the client secret value. Javascript single page apps and mobile applications are good examples of when this flow is often used.  
+
+Steps for the User Agent Flow (more detail on page 134 of the Becoming a CTA Book):
+
+1) The user starts the application.  
+2) The application checks for a valid access token or refresh token. If none are found, the app starts the OAuth/OpenId connect user agent flow. This is similar to the web server flow but the response type passed is token.  
+3) The request is sent to the authorization server.  
+4) The auth server checks for an existing and valid session token stored in a cookie associated with the servers domain.  
+5) The user is presented with a login screen served by the auth server. They enter their username and password to authenticate. They are then presented with a screen asking for approval to allow the app to access specific scopes (resources) on the resource server.  
+6) The user is authenticated and an access token is granted. A refresh token and ID token can also be generated depending on the scopes used.  
+7) (Steps 7-10 are optional recommended steps if an ID token is retrieved) The client app validates the ID Token by verifying its digital signature.
+8) The client app can use the information in  the ID token to request the full profile details of the logged in user.  
+9) Profile details are returned.
+10) The client app uses the access token to request the resources from the resource server.  
+11) The resource server sends back the requested resource. 
+
+![User Agent Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/User%20Agent%20Flow.png?raw=true)
+
+---
 
 **_JWT Bearer Flow_** - 
 
