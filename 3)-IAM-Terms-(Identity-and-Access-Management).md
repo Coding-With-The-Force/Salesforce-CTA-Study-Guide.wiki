@@ -217,10 +217,10 @@ _Steps for the JWT Bearer Flow (more detail on page 137 of the Becoming a CTA Bo
 
 ---
 
-**_The Device Flow_** -
+**_The Device Flow_** - The device flow is normally used for devices that have limited input and display capabilities like TV's and appliances.
 
 
-**_The Asset Token Flow_** -  
+**_The Asset Token Flow_** - This flow is normally used for IoT (Internet of Things) devices
 
 
 **_The Username-Password Flow_** -    
