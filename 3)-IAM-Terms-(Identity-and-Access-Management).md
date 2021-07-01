@@ -202,8 +202,20 @@ _Steps for the User Agent Flow (more detail on page 134 of the Becoming a CTA Bo
 
 ---
 
-**_JWT Bearer Flow_** - 
+**_JWT Bearer Flow_** - The JWT flow is most often used when you want to authorize a client app to a resource server without requiring the user to login. The digital signature in the JWT token will be used to authenticate the client app to the resource server. Since there it is not required the user actually login with this flow, the user will have needed to authorize this app by logging in at a different stage in the client app or be authorized by an admin to be able to execute this flow. A good example of admin authorized users for authentication flows in SF is when you setup a connected app, there is a setting you can adjust called "Admin approved users are pre-authorized". The users filled out in that section of the connected app are "admin authorized users" that can run the authentication flow. This flow is often used for automated background processes, scheduled jobs, etc.
 
+_Steps for the JWT Bearer Flow (more detail on page 137 of the Becoming a CTA Book):_  
+
+1) The client app checks for a valid access token.  
+2) The client app generates a JWT and signs is using its private key/certificate and then sends this to the auth server to request an access token.  
+3) The auth server receives the JWT and validates its signature using the public key/cert of the client app.  
+4) The access token is returned to the client app.  
+5) The client app uses the access token to request the resource from the resource server.  
+6) The resource server returns the requested resource.
+
+![JWT Bearer Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/JWT%20Bearer%20Flow.png?raw=true)
+
+---
 
 **_The Device Flow_** -
 
