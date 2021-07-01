@@ -165,13 +165,26 @@ _The steps for the Web Server Flow are as follows (More detail on page 129 of Be
 
 The Refresh Token flow is used to get a new access token using a refresh token. 
 
+_Steps for the Refresh Token Flow (more detail on page 133 of the Becoming a CTA Book):_
+
+1) The user visits the client application (for example a website a user visits). The app tries to access data on behalf of the user from the resource server.  
+2) The client app checks for a valid access token for the resource server that corresponds to the user. It finds one but it's expired, however the client app is unaware it's expired.  
+3) The client app uses the expired access token to request the resource from the resource server.  
+4) The resource server returns a response indicating the request isn't authorized due to the expired token.  
+5) The client app uses the refresh token to get a new access token from the authorization server.  
+6) The authorization server receives the post request, issues an access token and returns it to the client app.  
+7) The client app receives the access token and uses this new token to request resources from the resource server.  
+8) The resource server responds and sends back the requested resource.   
+
+![Refresh Token Flow](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/Refresh%20Token%20Flow.png?raw=true)
+
 ---
 
 **_User Agent Flow (Implicit Flow)_** -  
 
 This flow is less secure than the web server flow and is primarily used for client apps that are unable to provide secure storage for the client secret value. Javascript single page apps and mobile applications are good examples of when this flow is often used.  
 
-Steps for the User Agent Flow (more detail on page 134 of the Becoming a CTA Book):
+_Steps for the User Agent Flow (more detail on page 134 of the Becoming a CTA Book):_
 
 1) The user starts the application.  
 2) The application checks for a valid access token or refresh token. If none are found, the app starts the OAuth/OpenId connect user agent flow. This is similar to the web server flow but the response type passed is token.  
