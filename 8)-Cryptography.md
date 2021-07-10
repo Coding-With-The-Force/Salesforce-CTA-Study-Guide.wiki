@@ -12,9 +12,22 @@
 
 **_Certificate_** - A certificate is an electronic document that contains an encryption key called the public key in addition to data like the issuer, the purpose of the cert and more. The cert is used to prove the authenticity of an entity (such as a server) that owns the private key of the certs public key. A good example of this is how secure https websites work. They register with a certificate authority who digitally signs and produces a cert for the site to store. Now, when a user traverses to the site it presents that cert with the CA's digital signature on it to prove the sites identity. This allows the browser to verify the site is legitimate to prevent man in the middle attacks.  
 
-**_Block Cipher_** - The name given to crypto algorithms that operate on fixed length groups of bits (blocks). 
+**_[Block Cipher](https://en.wikipedia.org/wiki/Block_cipher)_** - The name given to crypto algorithms that operate on fixed length groups of bits (blocks). 
 
 ---
 
 
-### Algorithms
+### Symmetric Cryptology Algorithms
+
+These are the algorithms that rely on a [symmetric key](https://en.wikipedia.org/wiki/Symmetric-key_algorithm#:~:text=Symmetric%2Dkey%20algorithms%20are%20algorithms,and%20the%20decryption%20of%20ciphertext.&text=The%20keys%2C%20in%20practice%2C%20represent,maintain%20a%20private%20information%20link.) (or the same key) for encrypting and decrypting cipher text. Storing the key in a safe place is absolutely critical for these algorithms. Since you must share the key between the sender of the encrypted data and the receiver of the encrypted data it presents an opportunity for malicious individuals to intercept the key in transit, there are however ways to deal with this issue. The two main types of symmetric crypto algorithms are stream ciphers and block ciphers. Some of the most popular symmetric crypto algorithms are [DES](https://en.wikipedia.org/wiki/Data_Encryption_Standard) and [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard). AES is supported by the [Salesforce Crypto class](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm).
+
+---
+
+### Hashing Algorithms
+
+Hashing algorithms exist to solve the problem of how to ensure the message I've received hasn't been tampered with. Hashing algorithms create a digest out of plain text that cannot be reversed back into plaintext. Hashing Algorithms typically do not need or use a key as their purpose is simply to ensure the integrity of the original plaintext. Hash algorithms are used in digital signatures, MAC algorithms, generating encryption keys, creating index data, detecting duplicate data and creating message checksums. Some popular hashing algorithms include [MD5](https://en.wikipedia.org/wiki/MD5) and [SHA](https://en.wikipedia.org/wiki/SHA-2). Both MD5 and SHA are supported by the [Salesforce Crypto class](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm) although MD5 has many weaknesses and should not be used.
+
+---
+
+
+
