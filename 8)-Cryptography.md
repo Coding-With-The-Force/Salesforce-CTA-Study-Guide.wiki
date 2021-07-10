@@ -4,7 +4,7 @@
 
 **_Key/Encryption Key_** - An encryption key is an input parameter that controls the output of a cryptographic algorithm to encrypt data. The key is also required to decipher the data. An example of how this works is the following. If our key was to, "write our words using the letter following the original letter in the alphabet" we would end up with something the words "Hi There" equating to  "Ij Uifsf". If we use our key of alphabet character + 1 to decrypt it we can easily figure out that Ij Uifsf = Hi There, but without it, it would be impossible to understand.  
 
-**_Key Management_** - This is literally the process of managing our cryptographic keys. It involves generating, exchanging, storing, using, replacing and destroying keys. It's important to know that Salesforce Shield supports bring your own key (BYOK), which allows a customer to have full control over the encryption keys in their org instead or relying on Salesforce's cloud generated keys.  
+**_Key Management_** - This is literally the process of managing our cryptographic keys. It involves generating, exchanging, storing, using, replacing and destroying keys. It's important to know that Salesforce Shield supports bring your own key (BYOK), which allows a customer to have full control over the encryption keys in their org instead or relying on Salesforce's cloud generated keys. [Documentation on Salesforce Key Management](https://help.salesforce.com/articleView?id=security_keys_using_master.htm&type=0)  
 
 **_Initialization Vector_** - The initial value used during the cipher process to encrypt data. This value is somewhat random and it is important because without it you cannot decrypt your first block of cipher text. You can still decrypt subsequent blocks but without the initialization vector it becomes impossible to decrypt the first block of your encrypted data. More info on [decrypting using the initialization vector here](https://www.youtube.com/watch?v=MzCXYpdcBJY&ab_channel=Computerphile). It's important to note that Initialization Vectors are not meant to be kept secret. They need to be known to be able to decrypt the first block of cipher text.
 
@@ -27,7 +27,45 @@ These are the algorithms that rely on a [symmetric key](https://en.wikipedia.org
 
 Hashing algorithms exist to solve the problem of how to ensure the message I've received hasn't been tampered with. Hashing algorithms create a digest out of plain text that cannot be reversed back into plaintext. Hashing Algorithms typically do not need or use a key as their purpose is simply to ensure the integrity of the original plaintext. Hash algorithms are used in digital signatures, MAC algorithms, generating encryption keys, creating index data, detecting duplicate data and creating message checksums. Some popular hashing algorithms include [MD5](https://en.wikipedia.org/wiki/MD5) and [SHA](https://en.wikipedia.org/wiki/SHA-2). Both MD5 and SHA are supported by the [Salesforce Crypto class](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm) although MD5 has many weaknesses and should not be used.
 
+![Hashing Algorithm Diagram](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/Crypto%20Diagrams/Hashing%20Algorithm%20Diagram.png?raw=true)
+
+
 ---
 
+### MAC Algorithms
 
+MAC Algorithms are similar to Hashing Algorithms in that they both generate a one-way digest of plain text but MAC algorithms are primarily created to verify the authenticity of the sender of the message as well as the authenticity of the message. To do this MAC algorithms use a key. This key must be known by both the sender and the receiver of the message. One popular MAC Algorithms is the [HMAC](https://en.wikipedia.org/wiki/HMAC) algorithm and its variants, all of which are supported by 
+the [Salesforce Crypto class](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm).
+
+![MAC Algorithm Diagram](https://github.com/Coding-With-The-Force/CTA_Study_Guide/blob/main/CTA_Repo_Images/Crypto%20Diagrams/MAC%20Algorithm%20Diagram.png?raw=true) 
+
+---
+
+### Asymmetric Cryptography Algorithms
+
+Asymmetric crypto algorithms are also often called public key crypto algorithms. These algorithms use two different keys to verify authenticity between communicating entities. The first key is referred to as the private key, which must be kept secret and the second is referred to as the public key which is ok to be shared. In these algorithms the outbound message is encrypted using the public key but it can only be decrypted by the private key. Asymmetric algorithms are typically used in two different scenarios (though there are many others). They are Message Confidentiality and Digital Signatures. RSA-SHA is the most popular asymmetric crypto algorithm and it's supported by the [Salesforce Crypto class](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm).
+
+---
+
+### How TLS (Transport Layer Security) Works
+
+TLS is a crypto protocol that has superseded the SSL (Secure Socket Layer Protocol). It is designed to secure communication between two applications over a network. When communication is secured by TLS the communication between two parties (typically a client and a server) has one or more of the following properties: 
+
+* A private connection: A symmetric encryption algorithm is used to encrypt all data transmitted between the two entities. The key that's used for this is unique per session and is generated as part of a handshake process.
+
+* Authentic Identity: The identity of the two parties can be verified using an asymmetric algorithm that utilizes CA signed certs.   
+
+* Reliable: Each message exchanged by the parties will include a MAC value to ensure that the message hasn't been modified. 
+
+An in depth example of TLS communication starts on page 91 of the Becoming a CTA book.
+
+--- 
+
+### How Two-way TLS Works
+
+Two-way TLS (sometimes referred to as two-way SSL) is similar to one way TLS with one main difference. In one-way TLS the client validates the servers cert to confirm the servers identity, but the server has no way to identify the client. In many cases the server verifying a client is not super important, but sometimes it is necessary for the server to verify this when it should only be serving data to specific clients. This scenario is when two way TLS is utilized.
+
+[How to setup two way TLS in Salesforce](https://help.salesforce.com/articleView?id=security_keys_uploading_mutual_auth_cert.htm&type=0)  
+[How to configure your client to use two way TLS in Salesforce](https://help.salesforce.com/articleView?id=security_keys_uploading_mutual_auth_cert_api.htm&type=0)
+    
 
