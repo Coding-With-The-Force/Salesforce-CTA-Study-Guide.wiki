@@ -35,7 +35,7 @@ Problems with P2P Integration:
 As you can see by the above points. It's not a great idea to go with a P2P integration solution, especially for a larger organization. It doesn't scale well with your business, it can be very unreliable and it can lead to some highly dependent applications that slows down technological change in your organization.
 
 
-**_Extract, Transform, Load (ETL)_**
+**_Extract, Transform, Load (ETL)_** - 
 
  
 
