@@ -8,7 +8,7 @@
 
 **_Remote Procedure Invocation_** - Remote Procedure Invocation or RPI is a style that is used when you want to call a specific piece of logic housed in another system. Say you have two systems and system A is responsible for leads for new franchises and system B is responsible for generating and sending those leads documentation on how to become a franchise if they are qualified. System A would reach out to System B and just call the exposed method for generating and sending the documentation for those leads. This is most often done via web services.  
 
-**_Messaging_** - Messaging is an asynchronous integration style where two or more systems are tied together via a message bus.
+**_Messaging_** - Messaging is an asynchronous integration style where two or more systems are tied together via a message bus, which has channels (virtual pipes) that connect the message sender to the message receiver. It uses message routers to determine how to navigate through the channels to deliver the message to the right receiving system. In this style the systems sending and receiving do not have to be up at the same moment in time, also due to the asynchronous nature of this integration style it lends itself to both scalability and flexibility. 
 
 ---
 
