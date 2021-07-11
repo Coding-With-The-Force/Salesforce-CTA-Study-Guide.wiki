@@ -19,3 +19,28 @@ https://resources.docs.salesforce.com/sfdc/pdf/integration_patterns_and_practice
 ---
 
 ### Integration Tools
+
+**_Point to Point Integration_** - Disclaimer, this approach should **NEVER BE PRESENTED IN A BOARD!!** You should utilize middleware like Mulesoft always, but it's important to understand why you shouldn't use it, so let's go through that.
+
+Problems with P2P Integration:
+
+1) The amount of unique channels established between systems can become enormous. To find out how many P2P integrations may become necessary between systems use the formula N(N-1)/2 replacing N with the number of systems being integrated together with P2P integrations. With just 5 systems we get 10 integrations, with 10 systems we get 45 integrations, so you can see the number exponentially grows with each system in the P2P integration chain.
+
+2) If a system becomes deprecated and another takes its place, it can be very hard to switch all P2P integrations to that new system. Each one could have varying business logic, outdated security standards that the new system won't support, etc. It can become very time consuming and costly.   
+
+3) Each P2P integration needs its own retry mechanisms and error handling. As opposed to a hub and spoke model (middleware) where you could just create this once for all integrations with the system being connected to.
+
+4) Reliability is normally substantially lower for P2P integrations. For instance if you had a chain of systems integrated System A -> System B -> System C the reliability could be calculated by using System A's Reliability * System B's Reliability * System C's Reliability. So if Sys A's reliability was .7 and Sys B's reliability was .8 and Sys C's reliability was .65 then the reliability would be .7 * .8 * .65 = .364. Not super ideal. The hub and spoke model significantly increases reliability. 
+
+As you can see by the above points. It's not a great idea to go with a P2P integration solution, especially for a larger organization. It doesn't scale well with your business, it can be very unreliable and it can lead to some highly dependent applications that slows down technological change in your organization.
+
+
+**_Extract, Transform, Load (ETL)_**
+
+ 
+
+
+
+  
+
+    
