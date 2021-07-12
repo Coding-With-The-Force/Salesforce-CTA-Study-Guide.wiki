@@ -35,10 +35,17 @@ Problems with P2P Integration:
 As you can see by the above points. It's not a great idea to go with a P2P integration solution, especially for a larger organization. It doesn't scale well with your business, it can be very unreliable and it can lead to some highly dependent applications that slows down technological change in your organization.
 
 
-**_Extract, Transform, Load (ETL)_** - 
+**_Extract, Transform, Load (ETL)_** - The ETL method of integration is basically when data is pulled from one or more data sources and then transformed into the format it needs to be to be loaded into one or more systems. After transformation it is then loaded into one or more systems. It's kinda like file transfer, but has some key differences. The basic principles of ETL are as follows:
+
+1) Access and then extract the data from one or many data sources.  
+2) Transform the data by formatting the data, validating the data, cleansing the data, etc  
+3) Access the system or systems you are loading the data into and then load the data into them. 
+
+Most ETL jobs are scheduled jobs that run on specified intervals, however, they can also be triggered using an HTTP listener in some cases as well.  
+Some of the more popular ETL tools available for SF are [Informatica PowerCenter](https://www.informatica.com/), [Informatica Cloud](https://www.informatica.com/), [Talend](https://www.talend.com/), [Jitterbit](https://info.jitterbit.com/Request-your-Free-Data-Loader.html) and [MuleSoft](https://www.mulesoft.com/). 
 
  
-
+**_Enterprise Service Bus (ESB)_** - ESB is a method of data integration where applications are integrated via a communication bus. All applications only communicate with the bus instead of each other.
 
 
   
