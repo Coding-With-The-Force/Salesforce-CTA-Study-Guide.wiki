@@ -1,6 +1,7 @@
 ### What is this wiki?
 
-This wiki houses all my notes for the CTA Exam as well as practice scenarios I'm legally allowed to share, example diagrams, etc
+This wiki houses all my notes for the CTA Exam as well as practice scenarios I'm legally allowed to share, example diagrams, etc.  
+Much of the content in this wiki are the most important pieces of different CTA guides available out there in the world. My most frequently used material to study for this has come from the Designer Exam trailheads and Tameem Bahri's Becoming a Salesforce Certified Technical Architect.
 
 ### Table of Contents:
 
