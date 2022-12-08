@@ -3,8 +3,9 @@
 This wiki houses all my notes for the CTA Exam as well as practice scenarios I'm legally allowed to share, example diagrams, etc.  
 Much of the content in this wiki are the most important pieces of different CTA guides available out there in the world. 
 When studying for this exam consider additionally reading through and studying the following:  
-1) Tameem Bahri's [Becoming a Salesforce Certified Technical Architect](https://amzn.to/3iHGIBz)  
-2) Architect Exam Trailmixes  
+* [Becoming a Salesforce Certified Technical Architect](https://amzn.to/3iHGIBz)  
+* Architect Exam Trailmixes
+* [The Architect Trailblazers Group](https://trailhead.salesforce.com/trailblazer-community/groups/0F930000000blKv?tab=discussion&sort=LAST_MODIFIED_DATE_DESC)  
 
 ### Table of Contents:
 
