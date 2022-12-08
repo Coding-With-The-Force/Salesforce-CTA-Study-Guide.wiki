@@ -1,7 +1,10 @@
 ### What is this wiki?
 
 This wiki houses all my notes for the CTA Exam as well as practice scenarios I'm legally allowed to share, example diagrams, etc.  
-Much of the content in this wiki are the most important pieces of different CTA guides available out there in the world. My most frequently used material to study for this has come from the Designer Exam trailheads and Tameem Bahri's Becoming a Salesforce Certified Technical Architect.
+Much of the content in this wiki are the most important pieces of different CTA guides available out there in the world. 
+When studying for this exam consider additionally reading through and studying the following:  
+1) Tameem Bahri's [Becoming a Salesforce Certified Technical Architect](https://amzn.to/3iHGIBz)  
+2) Architect Exam Trailmixes  
 
 ### Table of Contents:
 
