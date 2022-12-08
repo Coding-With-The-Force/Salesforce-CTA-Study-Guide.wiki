@@ -7,6 +7,8 @@ When studying for this exam consider additionally reading through and studying t
 * Architect Exam Trailmixes
 * [The Architect Trailblazers Group](https://trailhead.salesforce.com/trailblazer-community/groups/0F930000000blKv?tab=discussion&sort=LAST_MODIFIED_DATE_DESC)  
 
+***
+
 ### Table of Contents:
 
 1) <a href="https://github.com/Coding-With-The-Force/CTA_Study_Guide/wiki/1)-Licenses" target="_blank">Licenses</a>   
