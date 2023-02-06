@@ -15,7 +15,7 @@ You can find a breakdown of the [limits of standard reporting here](https://help
 
 ### CRM Analytics and Tableau  
 
-You may run into a situation where you are asked to report on millions of records (or you are asked for a multi-year or trending report, which often end up having millions of records), in these scenarios it will be important to incorporate CRM Analytics and/or Tableau based on exactly what needs to be implemented. You do not need to be a technical expert on Tableau or CRM Analytics, you just need to know how they work and when to use them.
+You may run into a situation where you are asked to report on millions of records (or you are asked for a multi-year or trending report, which often end up having millions of records), in these scenarios it will be important to incorporate CRM Analytics and/or Tableau based on exactly what needs to be implemented. Another common scenario you could benefit from these two tools are in a multi-org scenario where you need to pull data from multiple systems and/or SF instances together for reporting. You do not need to be a technical expert on Tableau or CRM Analytics, you just need to know how they work and when to use them.
 
 Here is an excellent [video introducing you to CRM Analytics capabilities](https://www.youtube.com/watch?v=wkSQruABcq8&ab_channel=Salesforce.org)  
 
