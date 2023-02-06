@@ -10,6 +10,14 @@ The exam is typically no more than 8 pages and it breaks down into the following
 * Reporting Requirements
 * Project and Dev Requirements
 
+It is a 4 hour and 25 minute long exam presented in front of a board of 3 other CTA's, and it consists of the following 3 events:
+
+* 180 minutes to read, solution, design and justify an architectural solution based on the 8 page scenario given to you.
+
+* 45 minutes to present the solution to the judges
+
+* 40 minutes for Q&A discussion (judges ask questions about your solution you presented)
+
 ***
 
 ### Technology and Materials allowed on Exam  
