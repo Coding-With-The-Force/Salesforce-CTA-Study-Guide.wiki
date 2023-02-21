@@ -10,10 +10,25 @@ When studying for this exam consider additionally reading through and studying t
 
 ### Table of Contents:
 
-1) <a href="https://github.com/Coding-With-The-Force/CTA_Study_Guide/wiki/1)-Licenses" target="_blank">Licenses</a>   
-2) <a href="https://github.com/Coding-With-The-Force/CTA_Study_Guide/wiki/2)-Data-Security" target="_blank">Data Security</a>
-3) <a href="https://github.com/Coding-With-The-Force/CTA_Study_Guide/wiki/3)-IAM-Terms-(Identity-and-Access-Management)">IAM Terms</a>   
-4) <a href="https://github.com/Coding-With-The-Force/CTA_Study_Guide/wiki/4)-OAuth-Flows">OAuth Flows</a>  
-5) <a href="https://github.com/Coding-With-The-Force/CTA_Study_Guide/wiki/5)-SAML-Flows-(Security-Assertion-Markup-Language)">SAML Flows</a>
+0) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/00)-CTA-Exam-Structure" target="_blank">Exam Structure</a>   
+1) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/01)-The-Diagrams" target="_blank">The Important Exam Diagrams</a>
+2) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/02)-Licenses">Licenses Guide</a>   
+3) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/03)-Org-Strategy-(Single-or-Multi-Org)">Org Strategy Guide</a>  
+4) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/04)-Data-Governance">Data Governance Notes</a>
+5) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/05)-Data-Security">Data Security Notes</a>
+6) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/06)-OAuth-Flows-&-Identity-and-Access-Management">OAuth and SAML Flows and IAM Terms</a>
+7) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/07)-Mobile-Solutions">Mobile Solutions Guide</a>
+8) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/08)-Integration-Patterns">Integration Pattern Notes</a>
+9) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/09)-Cryptography">Cryptology Notes</a>
+10) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/10)-Reporting">Reporting Notes</a>
+11) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/11)-Sales-Cloud-Objects">Sales Cloud Object Notes</a>
+12) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/12)-Service-Cloud-Objects">Service Cloud Object Notes</a>
+13) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/13)-CPQ-Objects">CPQ Object Notes</a>
+14) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/14)-Field-Sales-Objects">Field Sales Lightning (FSL) Notes</a>
+15) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/15)-Mulesoft-Notes">Mulesoft Notes</a>
+16) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/16)-Large-Data-Volume-Notes">Large Data Volume (LDV) Notes</a>
+17) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/17)-Powerpoint-Hotkey-Notes">Powerpoint Hotkeys to Memorize</a>
+18) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/18)-CTA-Board-Presentation-Tips">CTA Board Presentation Tips</a>
+19) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/19)-Managed-Packages-(Useful-to-the-CTA)">Managed Package Notes</a>
 
 There may be other wiki pages not currently listed here. Please check the pages tab to the right for more undocumented wiki pages.  
