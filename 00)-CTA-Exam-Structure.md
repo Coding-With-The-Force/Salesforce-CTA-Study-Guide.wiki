@@ -33,3 +33,19 @@ It is a 4 hour and 25 minute long exam presented in front of a board of 3 other 
 ### How the exam is Administered Virtually  
 
 The virtual exam is currently administered through webex and you must use a virtual machine that Salesforce controls. You also need to have a camera the is positioned so that they can see all of your screens, your hands, and surroundings while taking the exam.
+
+***
+
+### The 7 Sections Covered/Graded on the Exam
+
+During the exam you will be judged in the 7 areas listed below. You can fail up to 2 sections and be able to retake the exam for free (referred to as a section retake), however, only failing one section gives you an easier retake with (a smaller scenario) that focuses heavily on the section you failed. If you fail 2 sections you have to retake the entire exam (a full scenario) during your section retake. In either scenario you still must FULLY solve the scenario, not just the section you failed. If you fail more than 2 scenarios you fail the exam, if you  get a section retake and fail any of it, you fail the exam.
+
+**Exam Sections:**  
+
+1) System Architecture  
+2) Security  
+3) Data Model 
+4) Solution Architecture  
+5) Integration Architecture
+6) Development Life Cycle
+7) Communication
