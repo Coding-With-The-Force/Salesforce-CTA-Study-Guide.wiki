@@ -14,7 +14,7 @@
 
 ### Integration Patterns
 
-https://resources.docs.salesforce.com/sfdc/pdf/integration_patterns_and_practices.pdf
+[Salesforce's Guide to Integration Patterns](https://github.com/Coding-With-The-Force/CTA-Study-Guide/blob/main/CTA_Useful_Documentation/Useful_Salesforce_Documentation/integration_patterns_and_practices.pdf)
 
 ---
 
