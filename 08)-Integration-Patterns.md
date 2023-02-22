@@ -16,6 +16,8 @@
 
 Below are a list of integration patterns that you must know how and when to use when presenting your CTA solution (especially the system architecture diagram). MAKE SURE to use the terms listed below, these are the terms they expect to hear when you are presenting, other non-SF sanctioned terms will likely be questioned more than the terms below.  
 
+***
+
 _**Remote Process Invocation (RPI) - Request Reply:**_ 
 
 **Timing:**
@@ -24,6 +26,7 @@ _**Remote Process Invocation (RPI) - Request Reply:**_
 
 **When to Select it:**
   
+***
 
 _**Remote Process Invocation (RPI) - Fire and Forget:**_  
 
@@ -33,6 +36,7 @@ _**Remote Process Invocation (RPI) - Fire and Forget:**_
 
 **When to Select it:**
 
+***
 
 _**Batch Data Synchronization:**_  
 
@@ -42,6 +46,7 @@ _**Batch Data Synchronization:**_
 
 **When to Select it:**
 
+***
 
 _**Remote Call-In:**_  
 
@@ -51,6 +56,7 @@ _**Remote Call-In:**_
 
 **When to Select it:**
 
+***
 
 _**UI Update Based on Data Changes:**_    
 
@@ -60,6 +66,7 @@ _**UI Update Based on Data Changes:**_
 
 **When to Select it:**
 
+***
 
 _**Data Virtualization:**_   
 
@@ -69,7 +76,7 @@ _**Data Virtualization:**_
 
 **When to Select it:**
 
- 
+*** 
 
 Additional Notes:
 [Salesforce's Official Guide to Integration Patterns](https://github.com/Coding-With-The-Force/CTA-Study-Guide/blob/main/CTA_Useful_Documentation/Useful_Salesforce_Documentation/integration_patterns_and_practices.pdf)
