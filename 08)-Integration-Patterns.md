@@ -20,19 +20,26 @@ Below are a list of integration patterns that you must know how and when to use 
 
 _**Remote Process Invocation (RPI) - Request Reply:**_ 
 
-**Timing:**
+**Timing:** Synchronous
 
-**Pattern Explanation:**
+**Pattern Explanation:** Salesforce invokes a process on a remote system, waits for completion of that process, and then
+tracks state based on the response from the remote system.
 
-**When to Select it:**
+**When to Select it:** When you need to call out to an external system from SF and wait for it to reply with some data, maybe to update a record. Typically you would only do this in a scenario where you were working with a single record, but you could implement for several hundred potentially. If you get into the thousands of records being sent and updated a different pattern would be more appropriate.  
+
+**How to Implement in SF:** You can potentially use [enhanced external services](https://www.youtube.com/watch?v=xZJqp0DPvcI) to achieve this declaratively via a flow, but you need to ensure you know the limitations of this service (outlined on page 14 of the SF Integration guide linked below). You could also use a custom LWC, Aura or VF Page to do this callout and wait, however you need to ensure incorporate continuations in the event there is latency when calling out to the external service.  
+
+**Notes:** Do not forget to include an error handling strategy, have your solution check for existing records in the system so no dupes are made, and that the remote procedure/api is [idempotent](https://www.restapitutorial.com/lessons/idempotency.html)
   
 ***
 
 _**Remote Process Invocation (RPI) - Fire and Forget:**_  
 
-**Timing:**
+**Timing:** Asynchronous
 
-**Pattern Explanation:**
+**Pattern Explanation:** Salesforce invokes a process in a remote system but doesn’t wait for completion of the process.
+Instead, the remote process receives and acknowledges the request and then hands off control
+back to Salesforce.
 
 **When to Select it:**
 
@@ -40,9 +47,11 @@ _**Remote Process Invocation (RPI) - Fire and Forget:**_
 
 _**Batch Data Synchronization:**_  
 
-**Timing:**
+**Timing:** Asynchronous
 
-**Pattern Explanation:**
+**Pattern Explanation:** Data stored in Lightning Platform is created or refreshed to reflect updates from an external system,
+and when changes from Lightning Platform are sent to an external system. Updates in either
+direction are done in a batch manner.
 
 **When to Select it:**
 
@@ -50,9 +59,9 @@ _**Batch Data Synchronization:**_
 
 _**Remote Call-In:**_  
 
-**Timing:**
+**Timing:** Synchronous or Asynchronous
 
-**Pattern Explanation:**
+**Pattern Explanation:** Data stored in Lightning Platform is created, retrieved, updated, or deleted by a remote system.
 
 **When to Select it:**
 
@@ -60,9 +69,10 @@ _**Remote Call-In:**_
 
 _**UI Update Based on Data Changes:**_    
 
-**Timing:**
+**Timing:** Asynchronous
 
-**Pattern Explanation:**
+**Pattern Explanation:** The Salesforce user interface must be automatically updated as a result of changes to Salesforce
+data
 
 **When to Select it:**
 
@@ -70,9 +80,10 @@ _**UI Update Based on Data Changes:**_
 
 _**Data Virtualization:**_   
 
-**Timing:**
+**Timing:** Synchronous
 
-**Pattern Explanation:**
+**Pattern Explanation:** Salesforce accesses external data in real time. This removes the need to persist data in Salesforce
+and then reconcile the data between Salesforce and the external system.
 
 **When to Select it:**
 
