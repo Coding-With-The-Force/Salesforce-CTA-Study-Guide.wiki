@@ -29,7 +29,7 @@ tracks state based on the response from the remote system.
 
 **How to Implement in SF:** You can potentially use [enhanced external services](https://www.youtube.com/watch?v=xZJqp0DPvcI) to achieve this declaratively via a flow, but you need to ensure you know the limitations of this service (outlined on page 14 of the SF Integration guide linked below). You could also use a custom LWC, Aura or VF Page to do this callout and wait, however you need to ensure incorporate continuations in the event there is latency when calling out to the external service.  
 
-**Notes:** Do not forget to include an error handling strategy, have your solution check for existing records in the system so no dupes are made, and that the remote procedure/api is [idempotent](https://www.restapitutorial.com/lessons/idempotency.html)
+**Notes:** Do not forget to include an error handling strategy, have your solution check for existing records in the system so no dupes are made, and that the remote procedure/api is [idempotent](https://www.restapitutorial.com/lessons/idempotency.html). Do NOT FORGET that this all must be facilitated through middleware.
   
 ***
 
@@ -41,7 +41,13 @@ _**Remote Process Invocation (RPI) - Fire and Forget:**_
 Instead, the remote process receives and acknowledges the request and then hands off control
 back to Salesforce.
 
-**When to Select it:**
+**When to Select it:** When you can callout to an external system and it is not required for anything within SF to wait on that callout to complete.
+
+**How to Implement in SF:** The best course of action would be to use platform events here unless there is a legitimate reason not to (like the external system can't or won't support it). Platform events were basically made for this and can be used 100% declaratively or via apex if the customization is needed. You could also use outbound messaging in SF as well  
+
+
+**Notes:**  Don't forget that platform events have replay ids to use for retry mechanisms/error handling mechanisms in external systems. Platform Events are stored for 72 hours, so the retry mechanism must handle its issue within that time period or the PE will be lost. External services must integrate via the [Streaming API](https://developer.salesforce.com/docs/atlas.en-us.api_streaming.meta/api_streaming/intro_stream.htm) for PE's, you need to be aware of [its limits](https://developer.salesforce.com/docs/atlas.en-us.196.0.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_streaming_api.htm).
+
 
 ***
 
@@ -53,7 +59,11 @@ _**Batch Data Synchronization:**_
 and when changes from Lightning Platform are sent to an external system. Updates in either
 direction are done in a batch manner.
 
-**When to Select it:**
+**When to Select it:**  
+
+**How to Implement in SF:**  
+
+**Notes:**  
 
 ***
 
@@ -63,7 +73,11 @@ _**Remote Call-In:**_
 
 **Pattern Explanation:** Data stored in Lightning Platform is created, retrieved, updated, or deleted by a remote system.
 
-**When to Select it:**
+**When to Select it:**  
+
+**How to Implement in SF:**  
+
+**Notes:**  
 
 ***
 
@@ -74,7 +88,11 @@ _**UI Update Based on Data Changes:**_
 **Pattern Explanation:** The Salesforce user interface must be automatically updated as a result of changes to Salesforce
 data
 
-**When to Select it:**
+**When to Select it:**  
+
+**How to Implement in SF:**  
+
+**Notes:**  
 
 ***
 
@@ -85,7 +103,11 @@ _**Data Virtualization:**_
 **Pattern Explanation:** Salesforce accesses external data in real time. This removes the need to persist data in Salesforce
 and then reconcile the data between Salesforce and the external system.
 
-**When to Select it:**
+**When to Select it:**  
+
+**How to Implement in SF:**  
+
+**Notes:**  
 
 *** 
 
