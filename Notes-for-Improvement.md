@@ -13,3 +13,5 @@ Opt for custom over managed packages unless the users would use the majority of 
 All integrations should have Enterprise Service Bus used like Mulesoft handle things. No point to point integrations.
 
 Governance is easiest section retake 
+
+Melissa Shepard Guide: https://www.linkedin.com/pulse/guidance-cta-journey-melissa-shepard/
