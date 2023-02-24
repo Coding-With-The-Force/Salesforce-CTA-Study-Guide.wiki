@@ -29,6 +29,7 @@ When studying for this exam consider additionally reading through and studying t
 16) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/16)-Large-Data-Volume-Notes">Large Data Volume (LDV) Notes</a>
 17) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/17)-Powerpoint-Hotkey-Notes">Powerpoint Hotkeys to Memorize</a>
 18) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/18)-CTA-Board-Presentation-Tips">CTA Board Presentation Tips</a>
-19) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/19)-Managed-Packages-(Useful-to-the-CTA)">Managed Package Notes</a>
+19) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/19)-Managed-Packages-(Useful-to-the-CTA)">Managed Package Notes</a>  
+20) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/20)-Governor-Limits-and-Suggested-Best-Practices">Governor Limits Notes</a>   
 
 There may be other wiki pages not currently listed here. Please check the pages tab to the right for more undocumented wiki pages.  
