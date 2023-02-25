@@ -6,6 +6,8 @@ When studying for this exam consider additionally reading through and studying t
 * Architect Exam Trailmixes
 * [The Architect Trailblazers Group](https://trailhead.salesforce.com/trailblazer-community/groups/0F930000000blKv?tab=discussion&sort=LAST_MODIFIED_DATE_DESC)  
 
+DISCLAIMER: While this wiki hopes to simplify and make studying and preparing for the exam easier and less challenging to figure out, I do not believe it is possible to pass this exam without the help of many other people. You need to form a study group of 3-4 people to study this content with, but more specifically to solve and run CTA scenarios together. You NEED other strong architects in your group, not just your friends or close work colleagues. You should also have an existing CTA coach you if possible as it will definitely increase your chances of being prepared and passing. You can find these people in the Architect Trailblazers Group, flowrepublic or in consultancy firms internal CTA training programs.
+
 ***
 
 ### Table of Contents:
