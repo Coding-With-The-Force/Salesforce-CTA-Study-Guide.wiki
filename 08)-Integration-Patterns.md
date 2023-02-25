@@ -46,7 +46,9 @@ back to Salesforce.
 **How to Implement in SF:** The best course of action would be to use platform events here unless there is a legitimate reason not to (like the external system can't or won't support it). Platform events were basically made for this and can be used 100% declaratively or via apex if the customization is needed. You could also use outbound messaging in SF as well  
 
 
-**Notes:**  Don't forget that platform events have replay ids to use for retry mechanisms/error handling mechanisms in external systems. Platform Events are stored for 72 hours, so the retry mechanism must handle its issue within that time period or the PE will be lost. External services must integrate via the [Streaming API](https://developer.salesforce.com/docs/atlas.en-us.api_streaming.meta/api_streaming/intro_stream.htm) for PE's, you need to be aware of [its limits](https://developer.salesforce.com/docs/atlas.en-us.196.0.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_streaming_api.htm).
+**Notes:**  Don't forget that platform events have replay ids to use for retry mechanisms/error handling mechanisms in external systems. Platform Events are stored for 72 hours, so the retry mechanism must handle its issue within that time period or the PE will be lost. External services must integrate via the [Streaming API](https://developer.salesforce.com/docs/atlas.en-us.api_streaming.meta/api_streaming/intro_stream.htm) for PE's, you need to be aware of [its limits](https://developer.salesforce.com/docs/atlas.en-us.196.0.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_streaming_api.htm). Make sure you are familiar with what [CometD](https://cometd.org/about/) and [Long Polling](https://javascript.info/long-polling) are.  
+
+**Additional PE Notes:**  There are two options when setting up a PE in SF, you can have your PE's publish immediately or only publish after commit. If a subscriber (application outside of SF typically) is reliant on a record or records being stored in the system (for instance you send the sub a contact record and it expects to be able to go back and find that contact record) make sure to use publish after commit for your PE. If your subscriber is completely independent from the publisher and does not rely on data being successfully created in the publishers environment, feel free to use publish immediately.  
 
 
 ***
@@ -59,11 +61,13 @@ _**Batch Data Synchronization:**_
 and when changes from Lightning Platform are sent to an external system. Updates in either
 direction are done in a batch manner.
 
-**When to Select it:**  
+**When to Select it:**  You'll want to select this pattern when moving large chunks of data from one system to another, for instance loading order data from an external system in SF every week, or when you need to keep an external system up to data with any changes to data in your salesforce instance (a data warehouse for instance).
 
-**How to Implement in SF:**  
+**How to Implement in SF:** If Salesforce is the master of the data (the source of the data) typically the best approach is to use CDC (Change Data Capture), it's an OOTB tool that allows you capture any changes to records on your objects. It also works via the streaming api and functions similar to PE's just with fewer customization options. If an external system is the master, than an ETL tool of some kind (like Mulesoft) is in your best interest to use here in coordination with the SF Bulk API.  
 
-**Notes:**  
+**Notes:**  When importing large amounts of data with master-detail relationships make sure to group (in batches) records by their parent id (for instance group contacts by the accounts they are attached to), failure to do so will likely result in record locking issues when importing data. You need error handling in this scenario. You should try to have these batch operations take place during a specified window of time when users are not using the system, if that's not possible (your business is global 24/7) it's best to use data segmentation techniques to chunk updates to make it less likely that record locking and errors occur.
+
+**Additional LDV Notes:** Make sure you are familiar with LDV concepts when you find yourself using this pattern. Things like skinny tables, custom indexes, the bulk api and pk chunking. These will likely come into play or you may be asked about them in QA. This is a decent trailhead over LDV concepts in SF: [LDV Trailhead](https://trailhead.salesforce.com/content/learn/modules/large-data-volumes)
 
 ***
 
