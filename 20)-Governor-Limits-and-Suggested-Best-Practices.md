@@ -1,5 +1,8 @@
-### Salesforce Limits Cheatsheet (Provided by Krishna Avva)
+### Salesforce Limits Cheatsheet 
 
+[Salesforce Limits Official Quick Reference Guide (Covers everything but SF functions and feature license limits)](https://developer.salesforce.com/docs/atlas.en-us.242.0.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_overview.htm)
+
+Quick Reference Image (Provided by Krishna Avva):  
 ![Limits Cheat Sheet](https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/blob/main/CTA_Useful_Documentation/Additional_Useful_Guides/Limits_Cheatsheet.webp)
 
 ***
@@ -11,6 +14,14 @@
 
 ### Licensing Governor Limits:  
 
+[Official Salesforce Feature License Limit Documentation](https://help.salesforce.com/s/articleView?id=sf.overview_limits_general.htm&type=5)
+
 ***
 
 ### Config Limits:
+
+***
+
+### Salesforce Functions Limits:   
+
+[Official Salesforce Functions Limit Documentation](https://developer.salesforce.com/docs/platform/functions/guide/limits.html)
