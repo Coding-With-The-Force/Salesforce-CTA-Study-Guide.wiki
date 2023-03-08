@@ -92,13 +92,13 @@ _**UI Update Based on Data Changes:**_
 **Timing:** Asynchronous
 
 **Pattern Explanation:** The Salesforce user interface must be automatically updated as a result of changes to Salesforce
-data
+data by other users elsewhere in the system.
 
-**When to Select it:**  
+**When to Select it:**  Say you have an experience cloud site that allows users to register and pay for an event, however their card gets declined and they call into the support desk to help them process their payment. It could be helpful for the support rep to have a custom UI on the case record page that shows that order information for the user and have that custom UI update to show them how/why each payment was declined the moment it happened. That way when the customer does something in the community, the support rep can instantly know what happened instead of fishing through pages to find information.
 
-**How to Implement in SF:**  
+**How to Implement in SF:**  The best way to implement this these days in SF is to use platform events in coordination with an LWC that uses the empAPI. This will allow the LWC to subscribe to the platform events and get updated immediately on the LWC as soon as they come in.
 
-**Notes:**  
+**Notes:**  If you're unfamiliar with the empAPI you should [read up on it here](https://developer.salesforce.com/docs/atlas.en-us.api_streaming.meta/api_streaming/code_sample_lightning_cmp.htm). Also make sure you understand how to setup and use platform events.
 
 ***
 
@@ -109,11 +109,11 @@ _**Data Virtualization:**_
 **Pattern Explanation:** Salesforce accesses external data in real time. This removes the need to persist data in Salesforce
 and then reconcile the data between Salesforce and the external system.
 
-**When to Select it:**  
+**When to Select it:** If you want/need to display data in an external system so that users can view it without leaving the platform and without storing it on platform, this is the pattern for you. 
 
-**How to Implement in SF:**  
+**How to Implement in SF:**  The simplest, most OOTB approach is to use Salesforce Connect (or the cross org adapter if connecting to another SF instance). This allows you to display the data via external objects, query for data, as well as create, update and delete data. However, Salesforce Connect is expensive and may not be necessary if you just need to view small select portions of data from another system or they would like to fully login to and use another systems functionality. It may be more justifiable to use [a mashup](https://developer.salesforce.com/docs/atlas.en-us.salesforce_large_data_volumes_bp.meta/salesforce_large_data_volumes_bp/ldv_deployments_techniques_using_mashups.htm), which just means you either use a custom LWC to callout and retrieve that data for viewing and/or editing, or you use a [Canvas App](https://developer.salesforce.com/docs/atlas.en-us.platform_connect.meta/platform_connect/canvas_framework_intro.htm) to actually display the system within SF. 
 
-**Notes:**  
+**Notes:**  Please be aware of the MANY limitations of External Objects/Salesforce Connect. You can see most of them [here](https://help.salesforce.com/s/articleView?id=sf.platform_connect_considerations_compatibility.htm&type=5) and [here](https://help.salesforce.com/s/articleView?id=sf.platform_connect_considerations_reports.htm&type=5) and everything else [here](https://help.salesforce.com/s/articleView?id=sf.platform_connect_considerations.htm&type=5). The most significant limitations are that there is NO WAY STILL to do record level sharing for external objects, if you have access to the object, you have access to ALL OF ITS RECORDS! Also, if you create reports for these objects, you need to make sure that they will not hit the OData callout limits of 20k per hour, that sounds like a lot, but if you have thousands of users using thousands of reports it may not be.
 
 *** 
 
