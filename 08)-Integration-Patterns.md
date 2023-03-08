@@ -77,11 +77,13 @@ _**Remote Call-In:**_
 
 **Pattern Explanation:** Data stored in Lightning Platform is created, retrieved, updated, or deleted by a remote system.
 
-**When to Select it:**  
+**When to Select it:**  If you have an external system that needs to update data inside Salesforce after an event takes place in it. For example, say you have an external ERP system (maybe SAP) and that system updates an order as shipped, maybe that needs to also inform an order record in Salesforce that it has shipped (update the SF record). In instances like this we should use the remote call-in pattern.
 
-**How to Implement in SF:**  
+**How to Implement in SF:** The best way to implement the remote call-in pattern is either by using the REST API, the SOAP API, or for bulk transactions, the Bulk 2.0 API. The REST API is best for single record transactions (though it can update up to 200 records in one transaction thanks to the [Composite API](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_composite_composite.htm)). The SOAP API is best used if the system either only has the capability to do SOAP transactions, or you need to update thousands of records at a time. The Bulk API is best used if you need to update 2000 records or more in one go.
 
-**Notes:**  
+**Notes:**  Don't forget for the SOAP API you can/typically must either generate an Enterprise or Partner WSDL. A Partner WSDL is more abstract (useable in any org), whereas an Enterprise WSDL is more org specific. You should know when to use which ([you can find more on WSDL selection here](https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_quickstart_intro.htm)). Also it's important to remember that when querying for data using the SOAP or REST API you will only have up to 2000 records returned to you without using the queryMore functionality, this is why the Bulk API is best for transactions over 2000 records. Also, while the SOAP API can update thousands of records, it will only update 200 records per transaction.  
+
+Know your [API Limits](https://developer.salesforce.com/docs/atlas.en-us.242.0.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_api.htm). Salesforce will start rejecting you if your volumes are too large (among other things) so make sure you pick the right approach based on volume. Also DO NOT forget that the REST and SOAP API's can publish platform events, that is often very beneficial and desirable in scenarios where there is variable transaction volume, make sure you know [platform event limits](https://developer.salesforce.com/docs/atlas.en-us.242.0.platform_events.meta/platform_events/platform_event_limits.htm) as well.
 
 ***
 
