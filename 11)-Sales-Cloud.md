@@ -2,7 +2,7 @@
 
 Sales Cloud is really Salesforce's core product, and it will absolutely be included in your CTA scenarios, so you MUST know its functionality inside and out. Its primary focus is streamlining the sales process for Sales reps as well as some functionality via the campaign object that is commonly utilized by marketing teams to track marketing events and campaigns. We will go over each object, what it's used for as well as the major OOTB config features for marketing cloud (like lead conversion, enterprise territory management and sales forecasting) below.  
 
-Note: Unless otherwise stated, all objects have the ability to have sharing rules, sharing sets, sharing groups and OWD access set for record visibility.
+_**Note:**_ Unless otherwise stated, all objects have the ability to have sharing rules, sharing sets, sharing groups and OWD access set for record visibility.
 
 Additionally, unless otherwise noted, all objects are Full objects, meaning they can have profiles and/or perm sets setup for users to restrict object and field visibilities. 
 
@@ -41,7 +41,20 @@ Below is a list of every object related to sales cloud functionality, why and wh
 3) Campaigns  
 4) [AssociatedLocation](https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_associatedlocation.htm#:~:text=Represents%20a%20link%20between%20an,may%20have%20multiple%20customer%20accounts.)  
 5) [ChannelProgramMember](https://help.salesforce.com/s/articleView?id=sf.networks_channel_programs.htm&type=5) - This object stores members of a channel program, channel programs allow channel managers to create programs for different types of partner users like resellers, distributors, etc.    
-6) 
+6) Community Member - List of contacts tied to an account that were a member of a community  
+7) [Contact Roles](https://help.salesforce.com/s/articleView?id=sf.sales_core_contact_roles.htm&type=5) - This object is used to store information on the role a contact plays for an account, case, contract or opportunity. It helps your internal team know who to contact and when.  
+8) Contracts  
+9) Entitlements  
+10) [External Managed Accounts](https://www.learnexperiencecloud.com/s/article/External-Managed-Accounts) - This object allows customer community plus or partner users to access and manage multiple accounts and their users, instead of just one account. More info in the article linked above. 
+
+**Privacy and Consent Objects That Lookup to Account:**
+
+There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlikely you will be required**_ to know or use any of them on your exam, but it's possible you may be asked about there existence and why you didn't choose to use them. More information on [Privacy and Consent Management and how to use it here](https://www.linkedin.com/pulse/managing-consent-should-you-do-salesforceand-how-saurabh-gupta/).
+
+1) [Communication Subscription Consents](https://help.salesforce.com/s/articleView?id=sf.individuals_store_data_privacy.htm&type=5) - This is part of the privacy and communication cloud suite of objects (which is just part of SF now). It's used to store what channels of communication accounts have consented to.  
+2) [ContactPointAddress](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contactpointaddress.htm) - This object can be used to store multiple addresses for an Individual record (an object used for privacy and consent management designed to be a golden record for data on an individual in your system).   
+3) ContactPointEmails - This object is used for storing multiple emails and is tied to the individual record or account record.  
+4) ContactPointPhones - This object is used for storing multiple phone numbers.  
 
 **Sharing Options:**  
 
@@ -50,6 +63,8 @@ Below is a list of every object related to sales cloud functionality, why and wh
 3) Explicit Sharing -   
 4) Account Hierarchy Sharing -  
 5) Territory Sharing -  
+
+**Unique Configuration Options:** - 
   
 
 ***
