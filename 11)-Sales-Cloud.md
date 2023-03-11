@@ -18,7 +18,7 @@ Below is a list of every object related to sales cloud functionality, why and wh
 
 ***
 
-### Account Object Overview 
+### Account Object 
 
 The account object records represent an organization or an individual that your company is involved with in some way. It is not really a Sales Cloud specific object as it is utilized in the vast majority of Salesforce implementations. It is also the most critical object to understand as it has many unique OOTB features (especially sharing features).
 
@@ -73,7 +73,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-### Contact Object Overview    
+### Contact Object 
 
 **Record Storage:**  
 
@@ -89,7 +89,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-### Person Account Object Overview    
+### Person Account Object 
 
 **Record Storage:**  
 
@@ -105,7 +105,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-### Opportunity Object Overview    
+### Opportunity Object 
 
 **Record Storage:**  
 
@@ -121,7 +121,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-### Product Object Overview   
+### Product Object 
 
 **Record Storage:**  
 
@@ -137,7 +137,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-### Campaign Object Overview  
+### Campaign Object
 
 Campaigns are built for and represent marketing campaigns, shows, promotions, webinars, events, etc. It allows you to track the cost of the event, the opportunities generated from that event, the people who went to that marketing event, leads generated from that event, etc. You can also use the parent campaign functionality for large campaigns that have multiple events attached to them (for instance a tradeshow that has 10 webinars and 20 promotional emails and 5 shows) to get visibility into the profitability of the entire marketing campaign.
 
@@ -167,7 +167,7 @@ Campaigns are built for and represent marketing campaigns, shows, promotions, we
 
 ***
 
-### Campaign Member Object Overview: 
+### Campaign Member Object   
 
 **Record Storage:**  
 
@@ -183,7 +183,7 @@ Campaigns are built for and represent marketing campaigns, shows, promotions, we
 
 ***
 
-### Asset   
+### Asset Object  
 
 An asset represents an item of commercial value that a customer (account or a contact with an associated account) has purchased. Basically anything on of your consumers now actually owns and is relevant for you to track should be housed in this table.
 
