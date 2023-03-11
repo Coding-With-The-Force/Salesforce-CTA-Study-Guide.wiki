@@ -34,7 +34,7 @@ The account object records represent an organization or an individual that your 
 
 1) _**ParentId**_ - Used for account hierarchies (for instance if you had an account that represented Coca-Cola and you wanted to tie their child company Dasani to it).
 2) _**MasterRecordId**_ - Used only if account was merged by the OOTB merge tool into another account.
-3) _**Operating Hours (Only if Field Service Enabled)**_ - Represents the operating hours/business hours for the account.
+3) _**Operating Hours**_ - Represents the operating hours/business hours for the account.
 
 **OOTB Objects That Have Lookups To Account:**  
 
