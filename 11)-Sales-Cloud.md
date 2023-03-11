@@ -16,19 +16,38 @@ Additionally, unless otherwise noted, all objects are Full objects, meaning they
 
 Below is a list of every object related to sales cloud functionality, why and when it should be used, what its OOTB relationships are, how much data is stored per record, OOTB ways to share records for the object, and the licenses required to use it without significant custom builds.
 
-**_Account Object Overview:_** 
+**_Account Object Overview:_** The account object records represent an organization or an individual that your company is involved with in some way. It is not really a Sales Cloud specific object as it is utilized in the vast majority of Salesforce implementations. It is also the most critical object to understand as it has many unique OOTB features (especially sharing features).
 
-**Record Storage:**  
+**Record Storage:**  Accounts take up the typical 2kb of storage.
 
-**License Requirements:**
+**License Requirements:** Accounts can be used by every license type
 
-**Required Fields:**
+**Required Fields:**  
+1) Name  
+2) LastName (If it is a person account)
 
-**OOTB Lookups:** 
+**OOTB Lookups:**  
 
-**OOTB Objects That Have Lookups To Account:** 
+1) _**ParentId**_ - Used for account hierarchies (for instance if you had an account that represented Coca-Cola and you wanted to tie their child company Dasani to it).
+2) _**MasterRecordId**_ - Used only if account was merged by the OOTB merge tool into another account.
+3) _**Operating Hours (Only if Field Service Enabled)**_ - Represents the operating hours/business hours for the account.
 
-**Sharing Options:** 
+**OOTB Objects That Have Lookups To Account:**  
+
+1) Assets  
+2) Territories (ObjectTerritory2Association)  
+3) Campaigns  
+4) [AssociatedLocation](https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_associatedlocation.htm#:~:text=Represents%20a%20link%20between%20an,may%20have%20multiple%20customer%20accounts.)  
+5) 
+
+**Sharing Options:**  
+
+1) Account Teams -    
+2) Implicit Sharing -   
+3) Explicit Sharing -   
+4) Account Hierarchy Sharing -  
+5) Territory Sharing -  
+  
 
 ***
 
@@ -102,7 +121,8 @@ Below is a list of every object related to sales cloud functionality, why and wh
 
 **License Requirements:** Campaigns are accessible to the **Sales, Service and Partner Licensed** Salesforce users.
 
-**Required Fields:** Name
+**Required Fields:**  
+1) Name  
 
 **OOTB Lookups:**  
 
@@ -145,7 +165,9 @@ Below is a list of every object related to sales cloud functionality, why and wh
 
 **License Requirements:** Asset is an object that is accessible via both Sales, Service, CC, CC+, and Partner license types. It is NOT available for SF Platform licenses. 
 
-**Required Fields:** Name, AccountId OR ContactId (but the contact must have an associated account record)
+**Required Fields:**  
+1) Name   
+2) AccountId OR ContactId (but the contact must have an associated account record)
 
 **OOTB Lookups:** 
 1) **_ParentId_** - Used if there is a parent asset (for instance you have a headset that came with a computer).   
