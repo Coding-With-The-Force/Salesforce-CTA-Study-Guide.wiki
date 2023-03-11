@@ -18,7 +18,9 @@ Below is a list of every object related to sales cloud functionality, why and wh
 
 ***
 
-**_Account Object Overview:_** The account object records represent an organization or an individual that your company is involved with in some way. It is not really a Sales Cloud specific object as it is utilized in the vast majority of Salesforce implementations. It is also the most critical object to understand as it has many unique OOTB features (especially sharing features).
+### Account Object Overview 
+
+The account object records represent an organization or an individual that your company is involved with in some way. It is not really a Sales Cloud specific object as it is utilized in the vast majority of Salesforce implementations. It is also the most critical object to understand as it has many unique OOTB features (especially sharing features).
 
 **Record Storage:**  Accounts take up the typical 2kb of storage.
 
@@ -71,7 +73,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-**_Contact Object Overview:_**  
+### Contact Object Overview    
 
 **Record Storage:**  
 
@@ -87,7 +89,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-**_Person Account Object Overview:_**  
+### Person Account Object Overview    
 
 **Record Storage:**  
 
@@ -103,7 +105,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-**_Opportunity Object Overview:_**  
+### Opportunity Object Overview    
 
 **Record Storage:**  
 
@@ -119,7 +121,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-**_Product Object Overview:_** 
+### Product Object Overview   
 
 **Record Storage:**  
 
@@ -135,7 +137,9 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-**_Campaign Object Overview:_** Campaigns are built for and represent marketing campaigns, shows, promotions, webinars, events, etc. It allows you to track the cost of the event, the opportunities generated from that event, the people who went to that marketing event, leads generated from that event, etc. You can also use the parent campaign functionality for large campaigns that have multiple events attached to them (for instance a tradeshow that has 10 webinars and 20 promotional emails and 5 shows) to get visibility into the profitability of the entire marketing campaign.
+### Campaign Object Overview  
+
+Campaigns are built for and represent marketing campaigns, shows, promotions, webinars, events, etc. It allows you to track the cost of the event, the opportunities generated from that event, the people who went to that marketing event, leads generated from that event, etc. You can also use the parent campaign functionality for large campaigns that have multiple events attached to them (for instance a tradeshow that has 10 webinars and 20 promotional emails and 5 shows) to get visibility into the profitability of the entire marketing campaign.
 
 **Record Storage:** Campaign is an object that is unique in that **it uses 8kb of storage per record** instead of the typical 2kb that most object records take up.  
 
@@ -163,7 +167,7 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-**_Campaign Member Object Overview:_** 
+### Campaign Member Object Overview: 
 
 **Record Storage:**  
 
@@ -179,7 +183,9 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 
 ***
 
-**_Asset -_** An asset represents an item of commercial value that a customer (account or a contact with an associated account) has purchased. Basically anything on of your consumers now actually owns and is relevant for you to track should be housed in this table.
+### Asset   
+
+An asset represents an item of commercial value that a customer (account or a contact with an associated account) has purchased. Basically anything on of your consumers now actually owns and is relevant for you to track should be housed in this table.
 
 **Record Storage:** The Asset object is sometimes referred to as a magic object because it DOES NOT COUNT AGAINST STORAGE AT ALL! That's right, it takes up 0kb of storage to store asset records... wyld. There is no documentation over this, I was informed by Johann Furmann, could only find this [idea post](https://ideas.salesforce.com/s/idea/a0B8W00000GdpGKUAZ/salesforce-tips-tricks-data-storage) discussing it and tested it myself. Turns out, it's true lol.
 
