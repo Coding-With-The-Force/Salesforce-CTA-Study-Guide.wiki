@@ -16,6 +16,8 @@ Additionally, unless otherwise noted, all objects are Full objects, meaning they
 
 Below is a list of every object related to sales cloud functionality, why and when it should be used, what its OOTB relationships are, how much data is stored per record, OOTB ways to share records for the object, and the licenses required to use it without significant custom builds.
 
+***
+
 **_Account Object Overview:_** The account object records represent an organization or an individual that your company is involved with in some way. It is not really a Sales Cloud specific object as it is utilized in the vast majority of Salesforce implementations. It is also the most critical object to understand as it has many unique OOTB features (especially sharing features).
 
 **Record Storage:**  Accounts take up the typical 2kb of storage.
@@ -38,7 +40,8 @@ Below is a list of every object related to sales cloud functionality, why and wh
 2) Territories (ObjectTerritory2Association)  
 3) Campaigns  
 4) [AssociatedLocation](https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_associatedlocation.htm#:~:text=Represents%20a%20link%20between%20an,may%20have%20multiple%20customer%20accounts.)  
-5) 
+5) [ChannelProgramMember](https://help.salesforce.com/s/articleView?id=sf.networks_channel_programs.htm&type=5) - This object stores members of a channel program, channel programs allow channel managers to create programs for different types of partner users like resellers, distributors, etc.    
+6) 
 
 **Sharing Options:**  
 
