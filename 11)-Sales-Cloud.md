@@ -62,7 +62,9 @@ There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlike
 2) Implicit Sharing -   
 3) Explicit Sharing -   
 4) Account Hierarchy Sharing -  
-5) Territory Sharing -  
+5) Territory Sharing - 
+6) External Managed Accounts - 
+7) Account Relationships -  
 
 **Unique Configuration Options:** - 
   
