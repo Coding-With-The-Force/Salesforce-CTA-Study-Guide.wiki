@@ -1,6 +1,10 @@
 ### What is Sales Cloud
 
-Sales Cloud is really Salesforce's core product, and it will absolutely be included in your CTA scenarios, so you MUST know its functionality inside and out. Its primary focus is streamlining the sales process for Sales reps as well as some functionality via the campaign object that is commonly utilized by marketing teams to track marketing events and campaigns. We will go over each object, what it's used for as well as the major OOTB config features for marketing cloud (like lead conversion, enterprise territory management and sales forecasting) below.
+Sales Cloud is really Salesforce's core product, and it will absolutely be included in your CTA scenarios, so you MUST know its functionality inside and out. Its primary focus is streamlining the sales process for Sales reps as well as some functionality via the campaign object that is commonly utilized by marketing teams to track marketing events and campaigns. We will go over each object, what it's used for as well as the major OOTB config features for marketing cloud (like lead conversion, enterprise territory management and sales forecasting) below.  
+
+Note: Unless otherwise stated, all objects have the ability to have sharing rules, sharing sets, sharing groups and OWD access set for record visibility.
+
+Additionally, unless otherwise noted, all objects are Full objects, meaning they can have profiles and/or perm sets setup for users to restrict object and field visibilities. 
 
 ***
 
@@ -100,9 +104,36 @@ Below is a list of every object related to sales cloud functionality, why and wh
 
 **Required Fields:** Name
 
-**OOTB Lookups:** 
+**OOTB Lookups:**  
 
-**OOTB Objects That Have Lookups To Campaign:** 
+1) _**ParentId**_ - This lookup allows you to link a campaign to a parent campaign.  
+2) **_TentantId (Only relevant if you use pardot)_** - Gives you the ability to associate a campaign to a pardot business unit.
+
+**OOTB Objects That Have Lookups To Campaign:**  
+
+1) Campaign Member
+2) Opportunities  
+3) [Partner Fund Requests](https://help.salesforce.com/s/articleView?id=sf.networks_market_dev_request.htm&type=5)
+
+**Sharing Options/Considerations:**  
+
+1) For a user to be able to do ANYTHING OOTB (create, edit, delete, transfer) aside from view a campaign, they must have the "Marketing User" checkbox checked on their user record.   
+2) If you use Campaign Hierarchies, anyone with access to the parent record can see all statistical campaign data for campaigns lower in the hierarchy.  
+3) Campaigns have a unique OWD options where you can give all users in your org FULL ACCESS, as in they can all view, edit, transfer, delete and report on every record. This is uncommon and not typically suggested, but good to know it exists. It also can be private, public read, and public read/write.
+
+***
+
+**_Campaign Member Object Overview:_** 
+
+**Record Storage:**  
+
+**License Requirements:**
+
+**Required Fields:**
+
+**OOTB Lookups:**
+
+**OOTB Objects That Have Lookups To Campaign Member:**  
 
 **Sharing Options:**
 
@@ -131,7 +162,9 @@ Below is a list of every object related to sales cloud functionality, why and wh
 5) Entitlements (requires engagement management being enabled)  
 6) Locations (Only relevant for Field Service Lightning)
 
-**Sharing Options:** Asset has the ability in the OWD to be controlled by parent (contact or account id) or be public read, public read/write, or private, but ONLY if Asset Sharing is enabled in Asset settings in setup. If it's not enabled than access can only be determined by parent object records. Assets are now what's referred to as a full object (can control its object and field level access in profiles).  
+**Sharing Options:** 
+1) Asset has the ability in the OWD to be controlled by parent (contact or account id) or be public read, public read/write, or private, but ONLY if Asset Sharing is enabled in Asset settings in setup! If it's not enabled than access can only be determined by parent object records.  
+2) Assets are now what's referred to as a full object (can control its object and field level access in profiles).  
 
 ***
 
