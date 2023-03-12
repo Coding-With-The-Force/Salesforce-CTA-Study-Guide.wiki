@@ -47,11 +47,25 @@ The account object records represent an organization or an individual that your 
 7) [Contact Roles](https://help.salesforce.com/s/articleView?id=sf.sales_core_contact_roles.htm&type=5) - This object is used to store information on the role a contact plays for an account, case, contract or opportunity. It helps your internal team know who to contact and when.  
 8) Contracts  
 9) Entitlements  
-10) [External Managed Accounts](https://www.learnexperiencecloud.com/s/article/External-Managed-Accounts) - This object allows customer community plus or partner users to access and manage multiple accounts and their users, instead of just one account. More info in the article linked above. 
+10) [External Managed Accounts](https://www.learnexperiencecloud.com/s/article/External-Managed-Accounts) - This object allows customer community plus or partner users to access and manage multiple accounts and their users, instead of just one account. More info in the article linked above.  
+11) [Orders](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_order.htm)  
+12) Partner Fund Allocation  
+13) Partner Fund Claims  
+14) Partner Fund Requests  
+15) Partner Marketing Funds  
+16) Resource Preference (A standard object originally part of FSL)  
+17) 
+
+**Salesforce CPQ & Billing Objects That Lookup to Account:**  
+
+It is unlikely that you will be required to use CPQ & Salesforce Billing ([Billing cannot exist in your org without CPQ](https://help.salesforce.com/s/articleView?id=sf.blng_install_billing_package.htm&type=5)), but it is likely in the QA that you may be asked why you didn't use them and you will need to know them to justify your choice to not leverage them.  
+
+1) [Credit Memos](https://help.salesforce.com/s/articleView?id=sf.om_billing_objects.htm&type=5) - Object is used for issuing refunds after and invoice has been generated. 
+2) [Invoices](https://help.salesforce.com/s/articleView?id=sf.om_billing_objects.htm&type=5) - Object is used to represent an amount to be paid for an order.  
 
 **Privacy and Consent Objects That Lookup to Account:**
 
-There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlikely you will be required**_ to know or use any of them on your exam, but it's possible you may be asked about there existence and why you didn't choose to use them. More information on [Privacy and Consent Management and how to use it here](https://www.linkedin.com/pulse/managing-consent-should-you-do-salesforceand-how-saurabh-gupta/).
+There are a ton of these and I'm gonna list them below, HOWEVER, _**it is unlikely you will be required**_ to know or use any of them on your exam, but it's possible you may be asked about their existence and why you didn't choose to use them. More information on [Privacy and Consent Management and how to use it here](https://www.linkedin.com/pulse/managing-consent-should-you-do-salesforceand-how-saurabh-gupta/).
 
 1) [Communication Subscription Consents](https://help.salesforce.com/s/articleView?id=sf.individuals_store_data_privacy.htm&type=5) - This is part of the privacy and communication cloud suite of objects (which is just part of SF now). It's used to store what channels of communication accounts have consented to.  
 2) [ContactPointAddress](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contactpointaddress.htm) - This object can be used to store multiple addresses for an Individual record (an object used for privacy and consent management designed to be a golden record for data on an individual in your system).   
