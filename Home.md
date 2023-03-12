@@ -23,8 +23,8 @@ _**DISCLAIMER:**_ While this wiki hopes to simplify and make studying and prepar
 8) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/08)-Integration-Patterns">Integration Pattern Notes</a>
 9) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/09)-Cryptography">Cryptology Notes</a>
 10) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/10)-Reporting">Reporting Notes</a>
-11) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/11)-Sales-Cloud-Objects">Sales Cloud Object Notes</a>
-12) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/12)-Service-Cloud-Objects">Service Cloud Object Notes</a>
+11) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/11)-Sales-Cloud">Sales Cloud Object Notes</a>
+12) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/12)-Service-Cloud">Service Cloud Object Notes</a>
 13) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/13)-CPQ-Objects">CPQ Object Notes</a>
 14) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/14)-Field-Sales-Objects">Field Sales Lightning (FSL) Notes</a>
 15) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/15)-Mulesoft-Notes">Mulesoft Notes</a>
