@@ -49,12 +49,18 @@ The account object records represent an organization or an individual that your 
 9) Entitlements  
 10) [External Managed Accounts](https://www.learnexperiencecloud.com/s/article/External-Managed-Accounts) - This object allows customer community plus or partner users to access and manage multiple accounts and their users, instead of just one account. More info in the article linked above.  
 11) [Orders](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_order.htm)  
-12) Partner Fund Allocation  
-13) Partner Fund Claims  
-14) Partner Fund Requests  
-15) Partner Marketing Funds  
-16) Resource Preference (A standard object originally part of FSL)  
-17) 
+12) [Partner Fund Allocation](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_partnerfundallocation.htm)   
+13) [Partner Fund Claims](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_partnerfundclaim.htm)   
+14) [Partner Fund Requests](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_partnerfundrequest.htm) - Used by partners when they need/want to request funds.
+15) [Partner Marketing Funds](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_partnermarketingbudget.htm) - Used to represent funds available to channel partners for selling and marketing products and services.  
+16) [Service Contract](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_servicecontract.htm) - Represents a customer support contract.
+
+**Salesforce Field Service Lightning and/or Lightning Scheduler Objects That Lookup to Account:**  
+
+It is unlikely that you will be required to use FSL or Lightning Scheduler in your CTA scenarios, however it is likely you may be asked why you didn't leverage it in your solution if it could've potentially be leveraged to solve the problem, so you need to know enough about the package to justify your decisions.
+
+1) [Resource Preference](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_resourcepreference.htm) (A standard object originally part of FSL) - Used to allow accounts to have preferences for which field service agents perform field service work for them.  
+2) Service Appointments - Represents an in person service appointment in the field.    
 
 **Salesforce CPQ & Billing Objects That Lookup to Account:**  
 
