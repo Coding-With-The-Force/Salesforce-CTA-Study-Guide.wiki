@@ -40,8 +40,7 @@ The account object records represent an organization or an individual that your 
 
 1) Assets  
 2) Territories (ObjectTerritory2Association)  
-3) Campaigns  
-4) [AssociatedLocation](https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_associatedlocation.htm#:~:text=Represents%20a%20link%20between%20an,may%20have%20multiple%20customer%20accounts.)  
+3) Campaigns   
 5) [ChannelProgramMember](https://help.salesforce.com/s/articleView?id=sf.networks_channel_programs.htm&type=5) - This object stores members of a channel program, channel programs allow channel managers to create programs for different types of partner users like resellers, distributors, etc.    
 6) Community Member - List of contacts tied to an account that were a member of a community  
 7) [Contact Roles](https://help.salesforce.com/s/articleView?id=sf.sales_core_contact_roles.htm&type=5) - This object is used to store information on the role a contact plays for an account, case, contract or opportunity. It helps your internal team know who to contact and when.  
@@ -60,7 +59,8 @@ The account object records represent an organization or an individual that your 
 It is unlikely that you will be required to use FSL or Lightning Scheduler in your CTA scenarios, however it is likely you may be asked why you didn't leverage it in your solution if it could've potentially be leveraged to solve the problem, so you need to know enough about the package to justify your decisions.
 
 1) [Resource Preference](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_resourcepreference.htm) (A standard object originally part of FSL) - Used to allow accounts to have preferences for which field service agents perform field service work for them.  
-2) Service Appointments - Represents an in person service appointment in the field.    
+2) Service Appointments - Represents an in person service appointment in the field.  
+3) [AssociatedLocation](https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_associatedlocation.htm#:~:text=Represents%20a%20link%20between%20an,may%20have%20multiple%20customer%20accounts.)   
 
 **Salesforce CPQ & Billing Objects That Lookup to Account:**  
 
