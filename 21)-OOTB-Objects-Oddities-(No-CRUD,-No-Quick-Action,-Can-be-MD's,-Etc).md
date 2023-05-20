@@ -73,3 +73,12 @@
 5) Leads  
 6) Cases  
 7) Custom Objects  
+
+***
+
+### OOTB Object With Special Team Sharing  
+
+1) Account (Account Teams)
+2) Opportunity (Opportunity Teams)
+3) Case (Case Teams)
+4) Account (Account Contact Relationship) - This is particularly important for community users and sharing sets using related account
