@@ -29,7 +29,7 @@
 
 ### OOTB Objects that can't have their Object CRUD updated in Profiles or Perm Sets
 
-**Notes:** These are all TRUE OOTB details in a master detail relationship. More of these exist for other SF products but these are the main ones for Sales and Service. Additionally any updates made to these objects will fire triggers (and flows) on it and its parent due to allow of their parents having rollup summary fields on them.  
+**Notes:** These are all TRUE OOTB details in a master detail relationship. More of these exist for other SF products but these are the main ones for Sales and Service. Additionally any updates made to these objects will fire triggers (and flows) on it and its parent due to all of their parents having rollup summary fields on them.  
 
 1) Campaign Member  
 2) Order Product  
