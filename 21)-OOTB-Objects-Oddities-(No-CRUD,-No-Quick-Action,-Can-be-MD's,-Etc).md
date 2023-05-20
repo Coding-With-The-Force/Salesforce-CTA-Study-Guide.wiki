@@ -56,6 +56,9 @@
 1) Pricebook Entry (PBE)  
 2) Campaign Member  
 3) Account Team Member  
+4) Account Contact Relationship
+5) Case Team Member
+6) Opportunity Team Member
 
 ***
 
