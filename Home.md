@@ -33,6 +33,6 @@ _**DISCLAIMER:**_ While this wiki hopes to simplify and make studying and prepar
 18) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/18)-CTA-Board-Presentation-Tips">CTA Board Presentation Tips</a>
 19) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/19)-Managed-Packages-(Useful-to-the-CTA)">Managed Package Notes</a>  
 20) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/20)-Governor-Limits-and-Suggested-Best-Practices">Governor Limits Notes</a>  
-21) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/21)-OOTB-Objects-Oddities-(No-CRUD,-No-Quick-Action,-Can't-Be-Lookups,-Etc)">Standard Object Oddities</a>   
+21) <a href="https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/wiki/21)-Standard-Objects-Oddities-(No-CRUD,-No-Quick-Action,-Can't-Be-Lookups,-Etc)">Standard Object Oddities</a>   
 
 There may be other wiki pages not currently listed here. Please check the pages tab to the right for more undocumented wiki pages.  
