@@ -1,4 +1,4 @@
-### OOTB Objects Where Quick Actions are Not Available
+### Standard Objects Where Quick Actions are Not Available
 
 **Exp Cloud Notes:** Quick Actions are available in exp cloud sites, but must be added to the page layouts, dynamic actions are not available.  
 
@@ -14,7 +14,7 @@
 
 ***
 
-### OOTB Objects that can have Queue's Own Them  
+### Standard Objects that can have Queue's Own Them  
 
 1) Cases   
 2) Leads  
@@ -27,7 +27,7 @@
 
 ***
 
-### OOTB Objects that can't have their Object CRUD updated in Profiles or Perm Sets
+### Standard Objects that can't have their Object CRUD updated in Profiles or Perm Sets
 
 **Notes:** These are all TRUE OOTB details in a master detail relationship. More of these exist for other SF products but these are the main ones for Sales and Service. Additionally any updates made to these objects will fire triggers (and flows) on it and its parent due to all of their parents having rollup summary fields on them.  
 
@@ -41,7 +41,7 @@
 
 ***
 
-### OOTB Objects thats records take up Zero Storage Space  
+### Standard Objects thats records take up Zero Storage Space  
 
 1) Asset  
 2) Products  
@@ -51,7 +51,7 @@
 
 ***
 
-### OOTB Objects that can't be used in a Lookup Relationship Field  
+### Standard Objects that can't be used in a Lookup Relationship Field  
 
 1) Pricebook Entry (PBE)  
 2) Campaign Member  
@@ -62,7 +62,7 @@
 
 ***
 
-### OOTB Objects that can use Dynamic Forms  
+### Standard Objects that can use Dynamic Forms  
 
 **Note:** Dynamic forms are not available in experience cloud sites.
 
@@ -76,7 +76,7 @@
 
 ***
 
-### OOTB Object With Special Team Sharing  
+### Standard Object With Special Team Sharing  
 
 1) Account (Account Teams)
 2) Opportunity (Opportunity Teams)
