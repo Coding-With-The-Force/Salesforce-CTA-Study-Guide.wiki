@@ -92,4 +92,5 @@
 3) Pricebook sharing can only be done via the sharing button, they do not support sharing rules
 4) None of these objects have a share table in Salesforce (ex: Pricebook2Share does not exist)  
 5) Restriction of product visibility must go through pricebooks or by using LWC  
-6) Must have a standard pricebook entry for every currency for a product before you can add that product with a particular currency to a custom pricebook   
+6) Must have a standard pricebook entry for every currency for a product before you can add that product with a particular currency to a custom pricebook
+7) Triggers not allowed on PBE   
