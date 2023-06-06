@@ -82,3 +82,14 @@
 2) Opportunity (Opportunity Teams)
 3) Case (Case Teams)
 4) Account (Account Contact Relationship) - This is particularly important for community users and sharing sets using related account
+
+***
+
+### Important Pricebook, Product & PBE Sharing Information  
+
+1) Pricebook Entry visibility is controlled by Pricebook  
+2) Product Sharing rules only work for guest users, they are not available to normal users  
+3) Pricebook sharing can only be done via the sharing button, they do not support sharing rules
+4) None of these objects have a share table in Salesforce (ex: Pricebook2Share does not exist)  
+5) Restriction of product visibility must go through pricebooks or by using LWC  
+6) Must have a standard pricebook entry for every currency for a product before you can add that product with a particular currency to a custom pricebook   
