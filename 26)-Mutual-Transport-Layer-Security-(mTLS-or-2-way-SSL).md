@@ -32,3 +32,6 @@ mTLS prevents the following (typically):
 ### How to enable mTLS in Salesforce  
 
 You must send in a help ticket request to enable mTLS in your org. Once you do you can setup mutual authentication in Certificate and Key management within setup. Clients will need to connect to Salesforce on port 8443. It is also suggested to setup IP restrictions in SF for that client app as well.
+
+How to enable mTLS in SF Guide [here](https://help.salesforce.com/s/articleView?id=000382193&type=1)  
+How to setup mTLS in SF Guide [here](https://help.salesforce.com/s/articleView?id=sf.security_keys_uploading_mutual_auth_cert.htm&type=5)
