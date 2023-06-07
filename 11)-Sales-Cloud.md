@@ -232,7 +232,31 @@ An asset represents an item of commercial value that a customer (account or a co
 
 **Sharing Options:** 
 1) Asset has the ability in the OWD to be controlled by parent (contact or account id) or be public read, public read/write, or private, but ONLY if Asset Sharing is enabled in Asset settings in setup! If it's not enabled than access can only be determined by parent object records.  
-2) Assets are now what's referred to as a full object (can control its object and field level access in profiles).  
+2) Assets are now what's referred to as a full object (can control its object and field level access in profiles).   
+
+***
+
+### Quote Object
+
+**Quote Overview**
+
+The Quote object allows your sales reps a mechanism to haggle with the customer. If you need a way to provide a variety of pricing options for a customer, quotes are the way to go.  
+
+**Quote Unique Features**  
+
+Quotes have a couple unique features that are worth mentioning:
+
+1) You can sync a quote with its parent opportunity by clicking the "Sync Quote" button on the Quotes record page. Quote syncing keeps products (QLI's & OLI's) sync'd between the two records. You can only have one quote on an opportunity sync'd at a time. More on Quote Syncing [here](https://help.salesforce.com/s/articleView?id=sf.quotes_synch_overview.htm&type=5).  
+
+2) There is an OOTB feature/button that allows you to generate a PDF for a Quote. This is unique to the quote object. You can also setup multiple Quote templates for that PDF generation. More about Quote Templates [here](https://help.salesforce.com/s/articleView?id=sf.quotes_templates_supplemental.htm&type=5).
+
+**Quote Oddities:**  
+
+The weirdest thing about quotes are that the following:
+
+1) Quote syncing, Quote PDFs, and Quote PDF generation are not available on SF Mobile. Also QLI addition and deletion must be one by one on mobile instead of multiple QLI updates at a time.  
+
+2) Quotes have a master detail relationship to Opportunity (in Fall 2023 I believe this will cease to be true/be optional).  
 
 ***
 
