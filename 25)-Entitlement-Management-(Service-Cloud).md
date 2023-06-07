@@ -6,14 +6,7 @@ Entitlements indicate the level of support a customer is entitled to.
 
 ### Supported Objects  
 
-Entitlements are supported on the following objects:  
-
-1) Account  
-2) Case  
-3) Contact (Only in classic) 
-4) Assets  
-5) Service Contract  
-6) Contract Line Item  
+IT IS SUPER CRITICAL TO UNDERSTAND THE FOLLOWING! Entitlements and Entitlement Processes are two very different things! Entitlements can be linked to basically any object (via custom lookups to entitlement), however Entitlement Processes (the cool things that allow you to setup workflows and time dependent actions) are ONLY available on Case and Work Order AND NOTHING ELSE! So if you are suggesting to use those workflows/milestones on ANY OTHER OBJECT, it will not work. 
 
 ***
 
