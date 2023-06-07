@@ -4,9 +4,12 @@ I don't believe this is ever something that you absolutely must call out in your
 
 ### What is mTLS?  
 
-mTLS is a mechanism that allows both the client application AND the server to verify they both know each other and are supposed to be communicating with each other instead of just the client verifying that they know the server.  
+mTLS is a mechanism that allows both the client application AND the server to verify they both know each other and are supposed to be communicating with each other instead of just the client verifying that they know the server.    
 
-  
+Below is a flow of how this works:  
+![mTLS Flow](https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/blob/main/CTA_Repo_Images/mTLS.JPG)   
+
+[This video goes over mTLS in greater detail](https://www.youtube.com/watch?v=b38k2GiLDdc)
 
 ### When to use mTLS?  
 
