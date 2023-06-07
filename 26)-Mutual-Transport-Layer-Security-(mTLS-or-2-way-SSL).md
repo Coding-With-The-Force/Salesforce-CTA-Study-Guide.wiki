@@ -27,4 +27,8 @@ mTLS prevents the following (typically):
 
 2) Spoofing Attacks that try to imitate a client application because the fake application couldn't fake who it was because it would not be able to verify itself with the sever.  
 
-3) Credential stuffing (trying to use a username and password to auth to the server) won't work because the attacker couldn't prove (via a certificate) that it is who it is.  
+3) Credential stuffing (trying to use a username and password to auth to the server) won't work because the attacker couldn't prove (via a certificate) that it is who it is.   
+
+### How to enable mTLS in Salesforce  
+
+You must send in a help ticket request to enable mTLS in your org. Once you do you can setup mutual authentication in Certificate and Key management within setup. Clients will need to connect to Salesforce on port 8443. It is also suggested to setup IP restrictions in SF for that client app as well.
