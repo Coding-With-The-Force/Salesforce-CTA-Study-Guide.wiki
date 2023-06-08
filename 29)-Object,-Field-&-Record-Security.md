@@ -4,7 +4,7 @@
 
 MAKE SURE TO READ THIS THOROUGHLY! THERE ARE MANY VERY INCORRECT DEFINITIONS OF IMPLICIT SHARING EVERYWHERE! EVEN IN SF DOCS!   
 
-Implicit sharing is sharing that is managed/done automatically behind the scenes in Salesforce. This sharing is ONLY relevant to the following standard objects: Account, Case, Contact, and Opportunity. There are many other sources that say this is true for orders, contracts, and other objects, but implicit sharing DOES NOT come into play with any of those objects.
+Implicit sharing is sharing that is managed/done automatically behind the scenes in Salesforce. This sharing is ONLY relevant to the following standard objects: Account, Case, Contact, Opportunity, Contract, and Order.
 
 There are two types of implicit sharing, parent implicit sharing and child implicit sharing. We will go over both below.  
 
