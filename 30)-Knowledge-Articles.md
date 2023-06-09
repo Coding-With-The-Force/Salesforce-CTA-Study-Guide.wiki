@@ -8,7 +8,11 @@ Knowledge articles are used to help customers, partners, and internal Salesforce
 
 **Scheduled Publish** - When publishing a knowledge article you have the option to schedule a future date in which it will be published. Don't forget this OOTB feature exists!  
 
-**Public Knowledge Sharing** - 
+**Public Knowledge Sharing** -   
+
+**Knowledge Article Versioning & Version Comparison** -  
+
+**Voting** - 
 
 ***
 
@@ -36,9 +40,13 @@ You assign this additional license by checking the "Knowledge User" checkbox on 
 
 **Data Categories**
 
+***  
+
+### Knowledge Article Topics
+
 ***
 
-**Knowledge Classic Only Features**  
+### Knowledge Classic Only Features  
 
 There are unfortunately a ton of these, honestly if they aren't in this article above, you shouldn't learn them or suggest them imo. You don't wanna suggest classic only features on the board. It's a shame there are so many good ones they have still yet to port to lightning.
 
