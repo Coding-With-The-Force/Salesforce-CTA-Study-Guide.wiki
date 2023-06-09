@@ -65,6 +65,12 @@ Proxy Servers typically live within the DMZ, in front of the internal LAN firewa
 
 ***
 
+### Example Networking Setup  
+
+![Networking Setup](https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/blob/main/CTA_Repo_Images/Proxies.png)  
+
+***
+
 ### Additional Notes  
 
 Great Networking Tutorials can be found here: [Power Cert Animated Videos](https://www.youtube.com/@PowerCertAnimatedVideos)  
