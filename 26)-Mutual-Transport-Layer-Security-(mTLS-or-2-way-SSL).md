@@ -13,7 +13,7 @@ Below is a flow of how this works:
 
 ### When to use mTLS?  
 
-mTLS should be suggested/used when you are doing a server to server integration (non-browser based integration) and with IoT device. Typically you will implement this when you are using a JWT flow in your system landscape. ([Guide on how to setup JWT from Mule to SF](https://help.mulesoft.com/s/article/Salesforce-Connector-How-to-authenticate-using-JWT))  
+mTLS should be suggested/used when you are doing a server to server integration (non-browser based integration) and with IoT device. You'd want to consider setting up mTLS between your ESB (and ETL) and Salesforce to ensure that no malicious actors were trying to impersonate your ESB and call into your SF org to make updates.   
 
 It's important to note that platform events (and CDC) don't support mutual authentication. This is by design and will not be altered. You can view that [here](https://issues.salesforce.com/issue/a028c00000qPzGdAAK/mutual-authentication-is-not-enforced-for-platform-events-api).   
 
