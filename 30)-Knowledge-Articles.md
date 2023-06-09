@@ -8,7 +8,7 @@ Knowledge articles are used to help customers, partners, and internal Salesforce
 
 **Scheduled Publish** - When publishing a knowledge article you have the option to schedule a future date in which it will be published. Don't forget this OOTB feature exists!  
 
-**Voting** - 
+**Public Knowledge Sharing** - 
 
 ***
 
@@ -22,7 +22,7 @@ Then when on a knowledge article there will be a button that allows you to submi
 
 ### Knowledge Case Suggestions
 
-
+In Setup -> Knowledge Settings you will see an option that allows you to turn on knowledge article suggestions for cases and determine which fields on a case are used to find suggested articles in the OOTB case suggested articles component you can place on a case record page.
 
 ***
 
@@ -37,6 +37,10 @@ You assign this additional license by checking the "Knowledge User" checkbox on 
 **Data Categories**
 
 ***
+
+**Knowledge Classic Only Features**  
+
+There are unfortunately a ton of these, honestly if they aren't in this article above, you shouldn't learn them or suggest them imo. You don't wanna suggest classic only features on the board. It's a shame there are so many good ones they have still yet to port to lightning.
 
 ### Knowledge ERD  
 
