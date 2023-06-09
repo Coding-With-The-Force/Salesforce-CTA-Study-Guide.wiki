@@ -18,7 +18,7 @@ It's a 32bit numeric identifier for a computer or a device on a network (ex: 192
 
 ### What is a Subnet
 
-Subnets are divisions of your LAN, which are separated by a routed on your LAN. It helps manage traffic for large organizations.
+Subnets are divisions of your LAN, which are separated by a router on your LAN. It helps manage traffic for large organizations.
 
 ***
 
