@@ -1,3 +1,31 @@
-### Large Data Volume Notes
+### What Qualifies as LDV? 
 
-This section houses all of my notes on how to deal with large data volumes on an object in Salesforce.
+
+
+***
+
+### Skinny Tables  
+
+
+
+***
+
+### Custom Indexes  
+
+
+
+***
+
+### Account Skew  
+
+
+
+***
+
+### Owner Skew  
+
+
+
+***
+
+### Data Warehouses
