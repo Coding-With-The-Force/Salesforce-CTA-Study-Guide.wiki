@@ -6,6 +6,14 @@
 
 ### Experience Cloud Licensing  
 
+There are 6 license types for exp cloud users. There is more info on each one in the Licenses section of this wiki:  
+
+1) Customer Community - If your users login a ton, they don't need access to reports, and sharing sets are sufficient for their needs, this is the choice to go with. It's also the cheapest option.  
+2) Customer Community Login - Same as above, but should be used when users infrequently login (like maybe 5-10 times a year or less).  
+3) Customer Community Plus - If users login a ton and they either need access to reports & dashboards, or more advanced sharing mechanisms, this is the license to choose.  
+4) Customer Community Plus Login - Same as above, but should be used when users infrequently login (like maybe 5-10 times a year or less).  
+5) Partner User License - If users need to collaborate on the following OOTB objects: Leads, Opportunities, Campaigns, Quotes and/or Market Development Funds, they have to have a Partner User License. Make sure to think long and hard about this as these are very expensive licenses compared to the two above.  
+6) Partner User Login License - Same as above, but should be used when users infrequently login (like maybe 5-10 times a year or less).
 
 
 ***
@@ -76,11 +84,33 @@ Super User Access is available to CC+ & Partner licensed users in an experience 
 
 ### Account Relationships  
 
+Account Relationships allow you to share object records from one accounts users to another accounts users. This feature only is available to Partner & CC+ licensed users. You can share the following objects records that are associated with the accounts:  
+
+1) Order  
+2) Contact  
+3) Account  
+4) Campaign  
+5) Case  
+6) Lead  
+7) Opportunity  
+8) Partner Fund Allocation  
+9) Custom Objects     
+
+To set this up you'll do the following:   
+1) Go to Settings -> Digital Experience Settings -> Check the "Enable Account Relationships" checkbox.   
+2) You'll then go to your account rec, place the account relationships related list on the page and create a relationship.    
+3) Finally in Setup you'll go to "Account Relationship Data Sharing Rule Settings" and create the sharing rules for you account relationship records on an object by object basis.   
+
+***
+
+### Delegated Account Management  
+
 
 
 ***
 
 ### Delegated Administration  
+
 
 
 
