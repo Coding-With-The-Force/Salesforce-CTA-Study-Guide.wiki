@@ -105,26 +105,36 @@ To set this up you'll do the following:
 
 ### Delegated Account Management  
 
+This feature allows you to give external users (CC+ & Partner) the ability to manage their account members and their account brand information. Basically they get the following capabilities:  
 
+1) Create and Edit Users/Members  
+2) Reset a Users Password  
+3) Activate or Deactivate a User  
+4) Upload Brand Logos  
+5) Create Co-Branded Emails 
+6) Create Marketing Campaigns  
 
-***
-
-### Delegated Administration  
-
-
-
+You allow users this functionality by assigning the permission "Delegated External User Administrator" via a profile or perm set.  
 
 ***
 
 ### External Managed Accounts  
 
+This allows you to designate a user (CC+ or Partner) the ability to manage users on an account that is not directly tied to them. Maybe someone is the owner of one business and a co-owner of another, they might wanna manage the users for both businesses despite only being linked to one of them directly on their contact. This is an OOTB way to do just that.   
 
+To enable this feature do the following:   
+1) Go to a profile or perm set and enable the "Manage External Users" Permission.  
+2) On that same permission set or prof enable read access to the "External Managed Accounts" Object  
+3) Add the External Managed Account object to the related lists on Account page layouts.  
+4) Give the user the "Account Switcher User" permission on their user record.  
+5) Put the Account Switcher component in a community.   
 
+[More info here](https://www.learnexperiencecloud.com/s/article/External-Managed-Accounts)
 ***
 
 ### Approval Processes in Exp Sites  
 
-
+CC+ & Partner users can be assigned as approvers in an approval process or part of a queue that is assigned as an approver. Everything else works exactly the same as any other standard approval process setup.    
 
 ***
 
