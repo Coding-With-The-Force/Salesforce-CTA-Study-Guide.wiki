@@ -52,9 +52,9 @@ CC+ & Partner users account specific roles fall beneath the role of the first in
 
 ***  
 
-### Account Role Optimization  
+### Account Role Optimization (ARO)  
 
-
+If you have multiple roles enabled for your CC+ or Partner users, when a new contact is enabled for the first time for an account, up to 3 new roles are automatically created for those users. If you are anticipating you will likely have many CC+ or Partner users and are concerned that you might meet the 50k role limit (which can be pushed to an absolute maximum of 500k roles), you should consider using ARO. ARO only creates a single role for an account until multiple users are activated for that account. Meaning you can cut back on unnecessary roles until they actually become necessary.  
 
 ***
 
