@@ -42,6 +42,12 @@ CC+ & Partner users account specific roles fall beneath the role of the first in
 
 **NOTE:** Be wary of the number of roles you would be creating when suggesting roles. More than 2 million roles will cause performance issues at which point Account Role Optimization may be considered, as well as alternative licensing/setup options for your users.  
 
+***  
+
+### Account Role Optimization  
+
+
+
 ***
 
 ### Exp Site Translations  
