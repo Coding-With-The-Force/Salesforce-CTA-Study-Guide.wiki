@@ -7,6 +7,26 @@ There are only 4 mobile solution strategies that you need to consider on the exa
 3) Hybrid Apps (Apps build use JS frameworks, phonegap, etc)  
 4) HTML5 Apps (Web based apps framed into your phone via an app basically)  
 
+I would suggest trying to stay as OOTB as possible until you can't, so pick the SF mobile and and/or mobile publisher if you can. Some key features for it are in the sections below and LWC's can be used to provide the majority of other features you may want. Below I'll go over when to use Hybrid, Native, or HTML5.  
+
+**When to pick Hybrid:**
+1) Enhanced offline capabilities that SF Mobile cannot handle  
+2) When you need Bluetooth capabilities   
+3) Access to device functionality (This does not include Camera functionality or Geolocation functionality as LWC's can easily provide that in SF Mobile)
+4) If you need mobile device management (device monitored by company)  
+
+**When to pick Native:**  
+1) If you need background processing (geofencing, real time location)  
+2) Pixel perfect UI  
+3) The best performance  
+4) The best battery usage.
+
+**When to pick HTML 5:**  
+
+1) To be honest I wouldn't, but I will continue to look into this and see if it has some exceptional use case
+
+I would not specify the technology you use for hybrid or native if you use it, not worth the hassle. Instead just justify your hybrid choice and move on.
+
 ***
 
 ### Preventing user Logins  
