@@ -19,4 +19,25 @@ In many scenarios there is the mention of making sure that your mobile users don
 
 NOTE: While Biometric scanning is available via your mobile apps, you cannot actually use biometric scanning (facial recognition for instance) to login to Salesforce via your mobile apps, just to provide extra security when accessing the Salesforce Mobile App. (You can read the rather confusing documentation [here](https://help.salesforce.com/s/articleView?id=sf.salesforce_app_biometric_id.htm&type=5))   
 
+***
 
+### SF Mobile Offline Access  
+
+With SF Mobile users have the ability to cache data for up to 7 objects in their org. They set these caching preferences themselves in their settings -> offline preferences. If a user doesn't setup these preferences SF caches up to 30 records for their last for accessed objects. In addition to this, users tasks and their 5 most recently accessed dashboards are cached. Logging out of the app removes all cached data.  
+
+You cannot do the following in offline mode:  
+
+1) Create new records.  
+2) Aside from the Edit and Delete Quick Actions, no other Quick Actions are available.  
+3) Dependent lookups & picklists are not supported  
+4) Lookup filters aren't supported  
+5) Experience Cloud Sites aren't supported offline  
+
+NOTE: Offline access is not available in mobile publisher
+
+
+***
+
+### Mobile Publisher  
+
+If you want a branded app for your experience cloud sites you can leverage mobile publisher to provide that. So if app branding is a requirement just mention mobile publisher.  
