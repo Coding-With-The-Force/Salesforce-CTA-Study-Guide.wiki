@@ -1,4 +1,4 @@
-What is a DMS?
+### What is a DMS?
 
 A DMS is a document management system. In many cases you may just opt to use Salesforce as your document management system, but in certain situations your file sizes may be to large to store in Salesforce and would be better stored/more affordable to store in an external system like SharePoint. It's also possible your scenario informs you that they have a DMS that they would like to integrate with Salesforce, in which case you need to know your options and limitations
 
