@@ -93,4 +93,15 @@
 4) None of these objects have a share table in Salesforce (ex: Pricebook2Share does not exist)  
 5) Restriction of product visibility must go through pricebooks or by using LWC  
 6) Must have a standard pricebook entry for every currency for a product before you can add that product with a particular currency to a custom pricebook
-7) Triggers not allowed on PBE   
+7) Triggers not allowed on PBE    
+
+***
+
+### Standard Objects That Can Be Controlled By Parent  
+
+1) Asset  
+2) Contact  
+3) Order  
+4) Activity (Tasks & Events)
+
+NOTE: Contract also has an odd master detail relationship to Account that very closely mimics the controlled by parent setup but this cannot be altered like those listed above. 
