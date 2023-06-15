@@ -32,4 +32,4 @@ Each org comes with a default of 10GB of storage space. It is then allotted addi
 
 If you had 2 million opportunity records (2KB per Opp) that would take up 4,000,000KB or 4,000MB or 4GB.  
   
-If you had 600 internal users and 10,000 CC+ users you would end up with 72GB of data storage for the internal users (600*120MB = 72,000MB/1000 = 72GB) and you would end up with 20GB of storage for the CC+ users (2MB*10,000 = 20,000MB/1000 = 20GB) for a total of 102GB of storage in your org (10GB + 72GB + 20GB = 102GB).  
+If you had 600 internal users and 10,000 CC+ users you would end up with 72GB of data storage for the internal users (600 x 120MB = 72,000MB/1000 = 72GB) and you would end up with 20GB of storage for the CC+ users (2MB x 10,000 = 20,000MB/1000 = 20GB) for a total of 102GB of storage in your org (10GB + 72GB + 20GB = 102GB).  
