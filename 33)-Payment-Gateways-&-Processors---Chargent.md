@@ -20,14 +20,24 @@ If there is a need for a user/customer to pay for something, you will likely nee
 
 Most payment gateways have the following functionality (and unless it is otherwise stated you should assume they have it and put it in your assumptions slide):  
 
-1) REST & SOAP API Services (would only suggest API use if a perfect fluid UI is explicitly stated and I would suggest using chargent to make that ultra simple)  
+1) REST & SOAP API Services (would only suggest API use if a perfect fluid UI is explicitly stated and **I would suggest using chargent** to make that ultra simple)  
 2) The ability to store payment options/preferences  
 3) The ability to manage recurring billing  
-4) A way to deep link/re-direct to a hosted page for payment processing (I would always pick this over the API unless a perfect fluid UI is explicitly stated)  
+4) **Hosted Checkout/Payment Pages (I would always pick this over the API unless a perfect fluid UI is explicitly stated)  **
 
 It's important to remember that each of these features exist. There is no need to build this functionality within Salesforce and risk PCI compliance when your payment gateways can manage all of that.  
 
-***  
+*** 
+
+### Paypal Example of Hosted Checkout Page
+ 
+Information on how to setup a hosted checkout page and both send and receive information from it: [PayPal Configure Hosted Checkout Page](https://developer.paypal.com/api/nvp-soap/payflow/integration-guide/configure-hosted-checkout/)  
+
+Information on how Gateway Secure Token's work and Transparent Redirects: [Gateway Secure Tokens and Transparent Redirects](https://developer.paypal.com/api/nvp-soap/payflow/integration-guide/configure-hosted-checkout/)  
+
+NOTE: Transparent redirects allow you to post to your payment gateway without actually traversing to a separate page.
+
+***
 
 ### Populate Examples of Payment Gateways that are also Payment Processors  
 
