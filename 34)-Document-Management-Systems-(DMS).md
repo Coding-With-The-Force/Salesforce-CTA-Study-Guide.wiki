@@ -6,7 +6,7 @@ A DMS is a document management system. In many cases you may just opt to use Sal
 
 ### Files Storage Limits and Calculations 
 
-**Max File Size:** The maximum file size for a file in Salesforce is 2GB. If you have a need to upload files larger than that, you will need a DMS.  
+**Max File Size:** The maximum file size for a file in Salesforce is 2GB (and a maximum of 100mb on Salesforce's mobile app or mobile publisher). If you have a need to upload files larger than that, you will need a DMS.  
 
 **Data Storage Calculations:** Each org comes with 10GB of file storage capacity, and for each internal licensed user (not external community licenses) you will receive an additional 2GB of file storage capacity. So if you have 300 sales cloud users and 300 service cloud users in your org you would end up with 1210GB of file storage space (300*2 + 300*2 + 10 = 1210).
 
