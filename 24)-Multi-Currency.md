@@ -6,6 +6,8 @@ Multi-Currency is a way in SF to allow you to have multiple currencies for your 
 
 2) If you alter an exchange rate without advanced multi-currency enabled, it updates the exchange rates/values for every currency field regardless of whether an opp or quote is closed. So MAKE SURE to use advanced multi-currency if you don't want that to happen and you want to leverage dated exchange rates.
 
+3) Advanced Multi-Currency ONLY works on Opportunities and their related objects (Opp Prods, Opp Prod Sched, Opp Splits) and NOTHING else! So if you needed dated exchange rates on Orders, Quotes, etc you need a custom solution. Additionally dated exchange rates are not considered in forecasts.
+
 ### Basic Setup Info for Multi-Currency  
 
 To enable multi-currency you need to do the following steps:  
