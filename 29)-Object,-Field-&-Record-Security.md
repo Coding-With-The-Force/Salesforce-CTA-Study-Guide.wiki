@@ -1,6 +1,6 @@
 # Record Security  
 
-### Implicit Sharing 
+### Internal User Implicit Sharing
 
 MAKE SURE TO READ THIS THOROUGHLY! THERE ARE MANY VERY INCORRECT DEFINITIONS OF IMPLICIT SHARING EVERYWHERE! EVEN IN SF DOCS!   
 
@@ -22,8 +22,20 @@ That's it, there is nothing else for parent implicit sharing, I have tested this
 
 NOTE: These child implicit shares only take place if you change Contacts, Opportunities and Case OWD record access from "Controlled By Parent". Otherwise these records get shared in a similar way to a master detail relationship, with the exception that they can have different owners than their account master record.
 
-DISCLAIMER: I believe a ton of people also include contracts, orders and assets in child implicit sharing because by default in sharing settings, orders and assets are set to "controlled by parent" which means record access for those objects are controlled by the Account record they are tied to. Additionally, contracts is "controlled by parent" as well, but you cannot alter this setting in "sharing settings" like you can for orders and assets. However this is completely different from child implicit sharing, it works a bit closer to master detail relationships, with the exception that these records can have different owners than their parent records (which is not normally possible with normal master detail relationships).
- 
+DISCLAIMER: I believe a ton of people also include contracts, orders and assets in child implicit sharing because by default in sharing settings, orders and assets are set to "controlled by parent" which means record access for those objects are controlled by the Account record they are tied to. Additionally, contracts is "controlled by parent" as well, but you cannot alter this setting in "sharing settings" like you can for orders and assets. However this is completely different from child implicit sharing, it works a bit closer to master detail relationships, with the exception that these records can have different owners than their parent records (which is not normally possible with normal master detail relationships).  
+
+
+***
+
+### External User Implicit Sharing
+
+There are two types of implicit sharing for experience site/portal users. They are the following:
+
+1) An experience cloud user (CC+ or Partner) can see all contacts, that have been enabled as community users, associated to the account their user is linked to. If you want them to be able to see all contacts linked to the account, regardless of whether they are community users, you must enable that in the exp sites settings: Setup -> Digital Experience -> Settings -> Check the box ""Allow users to see contacts that have not been enabled for partner or customer accounts".
+
+2) If an experience cloud site user (CC+ or Partner) is a contact on a case, then the user will gain read and write access to it. You can turn this off in Setup -> Sharing Settings -> uncheck the "Grant site users access to related cases" checkbox. 
+
+**NOTE:** I have tested these for CC users, they DO NOT work for them, this is super important as you will need to either grant them visibility via sharing sets or ownership instead of implicit shares.
 
 ***
 
