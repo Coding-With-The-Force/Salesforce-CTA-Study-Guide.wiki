@@ -1,6 +1,6 @@
 ### What is Multi-Currency
 
-Multi-Currency is a way in SF to allow you to have multiple currencies for your products with their various exchange rates. However it is important to note two things:
+Multi-Currency is a way in SF to allow you to have multiple currencies for your products with their various exchange rates. However it is important to note a few things:
 
 1) The exchange rates are static, they are not updated when the rates actually change in real time. You must manually change them (which is awful cause exchange rates change multiple times per day, but this is not really important for the CTA exam).  
 
