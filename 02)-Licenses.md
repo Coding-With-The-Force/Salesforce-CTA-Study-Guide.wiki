@@ -202,6 +202,8 @@ Also very important to remember there is a login variety of this license. Depend
 
 Sales Engagement is an add-on licenses for Sales Cloud users that enables them to leverage omni-channel, Service Cloud Voice, Einstein Activity Capture, and Einstein Lead Scoring
 
+More Info Here: https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/high_velocity_sales_impl_guide.pdf
+
 ***
 
 
