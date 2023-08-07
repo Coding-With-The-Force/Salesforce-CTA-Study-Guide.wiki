@@ -198,6 +198,12 @@ Also very important to remember there is a login variety of this license. Depend
 [Complete Breakdown of Partner Community License By Org Edition](https://www.salesforce.com/editions-pricing/experience-cloud/partner-relationship-management/?d=cta-body-promo-143)
 
 ---
+### Sales Engagement
+
+Sales Engagement is an add-on licenses for Sales Cloud users that enables them to leverage omni-channel, Service Cloud Voice, Einstein Activity Capture, and Einstein Lead Scoring
+
+***
+
 
 ### More Info
 
