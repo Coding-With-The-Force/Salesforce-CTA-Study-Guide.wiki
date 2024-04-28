@@ -19,7 +19,7 @@ The information we need to capture for consent management is:
 
 2) Contact Point Consent - This object represents the consent status for a variety of contact point records for an individual for each contact type. For example, a user may have 10 emails and have a different contact preference for each email. You would log all 10 email consent records here, and their consent preferences for each individual email would be stored on those records.
 
-3) Contact Point -  This object represents the many different points of contact for an individual, for example, if a user has 20 email addresses, 3 physical addresses, and 6 phone numbers, you would represent each of these as an individual contact point record.
+3) Contact Point Objects (Contact Point Email, Contact Point Phone, Contact Point Address) -  These objects represent the many different points of contact for an individual, for example, if a user has 20 email addresses, 3 physical addresses, and 6 phone numbers, you would represent each of these as an individual contact point record.
 
 4) Contact Point Type Consent - This is used to log the types of contact methods that an individual has stated its ok for your business to contact them with (ex: Email, Phone, Mail, etc). 
 
