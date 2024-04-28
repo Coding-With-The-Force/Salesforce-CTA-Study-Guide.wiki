@@ -13,6 +13,7 @@ The information we need to capture for consent management is:
 ### Core Salesforce Privacy and Consent Management  
 
 **The Consent Management Objects**  
+![Consent Cloud Objects ERD](https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/blob/main/CTA_OOTB_Object_ERDs/ConsentManagementDataModel.png?raw=true)  
 
 1) Individual - A way to provide a single view/golden record to link together all Contact, Person Account, Lead, User, and Employee records that represent someone in your system. The individual object is then linked to other consent mgmt objects to determine what points of contact they have approved for you to communicate with them. Its primary purpose is to store information about an individuals global consent choices (opting in to geolocation tracking, email marketing, etc)    
 
