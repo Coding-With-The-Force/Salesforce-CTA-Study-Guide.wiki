@@ -15,11 +15,11 @@ The information we need to capture for consent management is:
 **The Consent Management Objects**  
 ![Consent Cloud Objects ERD](https://github.com/Coding-With-The-Force/Salesforce-CTA-Study-Guide/blob/main/CTA_OOTB_Object_ERDs/ConsentManagementDataModel.png?raw=true)  
 
-1) Individual - A way to provide a single view/golden record to link together all Contact, Person Account, Lead, User, and Employee records that represent someone in your system. The individual object is then linked to other consent mgmt objects to determine what points of contact they have approved for you to communicate with them. Its primary purpose is to store information about an individuals global consent choices (opting in to geolocation tracking, email marketing, etc)    
+1) Individual - A way to provide a single view/golden record to link together all Contact, Person Account, Lead, User, and Employee records that represent someone in your system. The individual object is then linked to other consent mgmt objects to determine what points of contact they have approved for you to communicate with them. It also stores information about an individuals global consent choices for various communication and tracking options (opting in to geolocation tracking, email marketing, etc).    
 
-2) Contact Point Consent - This object represents the consent status for a variety of contact point records for an individual for each contact type. For example, a user may have 10 emails and have a different contact preference for each email. You would log all 10 email consent records here, and their consent preferences for each individual email would be stored on those records.
+2) Contact Point Objects (Contact Point Email, Contact Point Phone, Contact Point Address) -  These objects represent the many different points of contact for an individual, for example, if a user has 20 email addresses, 3 physical addresses, and 6 phone numbers, you would represent each of these as an individual contact point record.
 
-3) Contact Point Objects (Contact Point Email, Contact Point Phone, Contact Point Address) -  These objects represent the many different points of contact for an individual, for example, if a user has 20 email addresses, 3 physical addresses, and 6 phone numbers, you would represent each of these as an individual contact point record.
+3) Contact Point Consent - This object is tied to your contact point objects and determines their individual consent statuses for various communication types. 
 
 4) Contact Point Type Consent - This is used to log the types of contact methods that an individual has stated its ok for your business to contact them with (ex: Email, Phone, Mail, etc). 
 
@@ -29,6 +29,17 @@ The information we need to capture for consent management is:
 
 7) Data Use Legal Basis - This allows you to log the legal information regarding your data use purposes.  
 
+***
+
+**The Levels of Consent**
+
+1) Global Consent - This consent is managed by the individual object. If a user opts out of email on their individual object, all email communication should be turned off for that user.  
+
+2) Engagement Channel Consent - This consent level is managed by the ContactPointTypeConsent object. This can be used to turn off communication for all Contact Points that match this contact point type. 
+
+3) Contact Point Consent - This consent level is managed by the ContactPointConsent object and allows you to have your users opt out on a contact point by contact point basis. So they could opt out just a single email from email communications instead of all of their emails.
+
+4) Brand Consent - This consent level allows you to get even more granular and have contacts opt out their contact points on a brand by brand basis instead of for your entire company at once.
 
 ***
 
