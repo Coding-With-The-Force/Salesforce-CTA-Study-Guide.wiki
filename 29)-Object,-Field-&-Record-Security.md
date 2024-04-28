@@ -38,7 +38,13 @@ There are two types of implicit sharing for experience site/portal users. They a
 **NOTE:** I have tested these for CC users, they DO NOT work for them, this is super important as you will need to either grant them visibility via sharing sets or ownership instead of implicit shares.
 
 ***
+### Master-Detail Sharing Considerations  
 
+Objects with a master-detail relationship will have their record sharing determined by their parent record (master record). A user will not be able to see a child record (detail record) unless they can see the master record. For objects that have 2 master detail relationships, a user must have access to both master records to be able to view the detail record.
+
+Child objects (detail objects) will also always be controlled by parent in the OWD, and you cannot create sharing rules or sharing sets for them. 
+
+***
 ### Explicit Sharing  
 
 ***
