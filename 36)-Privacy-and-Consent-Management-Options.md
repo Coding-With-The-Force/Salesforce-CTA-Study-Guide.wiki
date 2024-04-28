@@ -57,4 +57,9 @@ There is a special Consent Message Handler on the Salesforce Streaming API that 
 [Consent Management Overview Video](https://youtu.be/iBod-OOf4Zg?si=pQ0phxONM4MKqK49)
 
 ***
-### Marketing Cloud Privacy and Consent Management
+### Marketing Cloud Privacy and Consent Management  
+
+This video goes over how to sync consent data from Core SF to MC:
+[Video Guide on How to Sync Consent Info from Core SF to MC](https://www.youtube.com/watch?v=kB6h5fbD9xg)
+
+Alternatively, if there is no need to sync or capture consent management info within core Salesforce, you could simply leverage the preferences center within Marketing Cloud to capture any necessary contact communication preferences for your Marketing Cloud contacts (or build a custom preferences center utilizing cloud pages).
