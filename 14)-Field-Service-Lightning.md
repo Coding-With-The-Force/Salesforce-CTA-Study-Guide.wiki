@@ -24,15 +24,23 @@ After purchasing Field Service Lightning and enabling it in Salesforce (via Setu
 
 **Service Territory Resource** - This object is a junction object between service territory and service resource. It exists because a service resource can work in multiple service territories at once in some instances.  
 
-**Work Type** - This object is used to define a work type which can then be assigned to work orders and work order line items to ensure that we match the right service resource to the work order. Work Types have Skill records associated to them to define the skills needed to get a work order done right.  
+**Work Type** - This object is used to define a work type which can then be assigned to work orders and work order line items to ensure that we match the right service resource to the work order. Work Types have Skill records associated to them to define the skills needed to get a work order done right. These essentially act as a template for common jobs.  
 
 **Skill** - This represents a skill that a service resource has or that is required for a work order to be completed. **Note:** You can only create skills in the Field Service Admin Guided Setup, or via SF Classic and you cannot delete skills after you have created them!   
 
-[Skill Setup Documentation](https://help.salesforce.com/s/articleView?id=sf.fs_create_skills.htm&type=5)  
+[Skill Setup Documentation](https://help.salesforce.com/s/articleView?id=sf.fs_create_skills.htm&type=5)   
+
+**Product Required** - This object is a junction between work type and product (the OOTB Product Object) to determine what products are needed to complete a work type
 
 **Timesheets** - This represents a timesheet for a specific period of time for a service resource (note you can only setup timesheets for "technician" service resources).   
 
-**Timesheet Entry** - These are daily timesheet entries that service resources will fill out to log the hours their worked each day against their timesheet.    
+**Timesheet Entry** - These are daily timesheet entries that service resources will fill out to log the hours their worked each day against their timesheet.   
+
+**Work Order** - Work Orders represent a customer request to for a service or product to be delivered to them.  
+
+**Work Order Line Items** - This object represents the individual tasks that need to be completed in order to fulfill the parent work order records request.   
+
+**Product Consumed** - This object is a junction between a product item and a work order. When you create one of these Product Consumed records Salesforce will automatically decrement the "Quantity on Hand" field on the product item record based on how much product you denoted as consumed on your Product Consumed record.   
 
 ***
 
