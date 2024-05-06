@@ -22,7 +22,13 @@ After purchasing Field Service Lightning and enabling it in Salesforce (via Setu
 
 **Service Territories** - These records represent a region/territory, you will associate your operating hours, and each service resource in a territory, to that territory. This ensures that each territory you do business in can only be serviced by service resources in that area, and during time frames appropriate for that area. You can create service territory hierarchies to break larger regions into smaller sub regions.     
 
-**Service Territory Resource** - This object is a junction object between service territory and service resource. It exists because a service resource can work in multiple service territories at once in some instances.   
+**Service Territory Resource** - This object is a junction object between service territory and service resource. It exists because a service resource can work in multiple service territories at once in some instances.  
+
+**Work Type** - This object is used to define a work type which can then be assigned to work orders and work order line items to ensure that we match the right service resource to the work order. Work Types have Skill records associated to them to define the skills needed to get a work order done right.  
+
+**Skill** - This represents a skill that a service resource has or that is required for a work order to be completed. **Note:** You can only create skills in the Field Service Admin Guided Setup, or via SF Classic.    
+
+[Skill Setup Documentation](https://help.salesforce.com/s/articleView?id=sf.fs_create_skills.htm&type=5)    
 
 ***
 
