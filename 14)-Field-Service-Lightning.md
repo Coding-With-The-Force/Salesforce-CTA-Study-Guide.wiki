@@ -26,7 +26,7 @@ After purchasing Field Service Lightning and enabling it in Salesforce (via Setu
 
 **Work Type** - This object is used to define a work type which can then be assigned to work orders and work order line items to ensure that we match the right service resource to the work order. Work Types have Skill records associated to them to define the skills needed to get a work order done right.  
 
-**Skill** - This represents a skill that a service resource has or that is required for a work order to be completed. **Note:** You can only create skills in the Field Service Admin Guided Setup, or via SF Classic.    
+**Skill** - This represents a skill that a service resource has or that is required for a work order to be completed. **Note:** You can only create skills in the Field Service Admin Guided Setup, or via SF Classic and you cannot delete skills after you have created them!   
 
 [Skill Setup Documentation](https://help.salesforce.com/s/articleView?id=sf.fs_create_skills.htm&type=5)  
 
