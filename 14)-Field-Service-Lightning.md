@@ -28,7 +28,11 @@ After purchasing Field Service Lightning and enabling it in Salesforce (via Setu
 
 **Skill** - This represents a skill that a service resource has or that is required for a work order to be completed. **Note:** You can only create skills in the Field Service Admin Guided Setup, or via SF Classic.    
 
-[Skill Setup Documentation](https://help.salesforce.com/s/articleView?id=sf.fs_create_skills.htm&type=5)    
+[Skill Setup Documentation](https://help.salesforce.com/s/articleView?id=sf.fs_create_skills.htm&type=5)  
+
+**Timesheets** - This represents a timesheet for a specific period of time for a service resource (note you can only setup timesheets for "technician" service resources).   
+
+**Timesheet Entry** - These are daily timesheet entries that service resources will fill out to log the hours their worked each day against their timesheet.    
 
 ***
 
