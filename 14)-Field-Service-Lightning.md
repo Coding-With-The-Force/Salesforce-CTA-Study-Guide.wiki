@@ -23,3 +23,30 @@ After purchasing Field Service Lightning and enabling it in Salesforce (via Setu
 **Service Territories** - These records represent a region/territory, you will associate your operating hours, and each service resource in a territory, to that territory. This ensures that each territory you do business in can only be serviced by service resources in that area, and during time frames appropriate for that area. You can create service territory hierarchies to break larger regions into smaller sub regions.     
 
 **Service Territory Resource** - This object is a junction object between service territory and service resource. It exists because a service resource can work in multiple service territories at once in some instances.   
+
+***
+
+### The Field Service Managed Package  
+
+Field Service has an optional manage package installation that will give you the following improvements to the Field Service Lightning Experience:  
+
+1) Guided Setup: This tool walks you through key setup tasks, including assigning permission sets, creating service resources, and customizing appointment booking settings.   
+
+2) Scheduling and optimization: Optimize your team’s schedule in a way that enforces your business objectives. Assign appointments according to your rules and priorities, such as worker skills, location, and availability.   
+
+3) Dispatcher console: Give dispatchers and supervisors a view of your field service operations. The dispatcher console includes a customizable appointment list, easy-to-reach scheduling actions, dynamic Gantt chart, and interactive map. Dispatchers can check that jobs are routed to the right people, receive alerts, and monitor appointments in real time.  
+
+4) Administration app: Manage optimization, customize the dispatcher console, and update your managed package settings in one place.  
+
+**Crew Management** - After you install the managed package, you will be able to grant your users access to do crew management via the crew management tab. To grant your users access to the crew management tab you need to do the following:
+
+1) Give them either the "FSL Admin Permissions", or "FSL Dispatcher Permissions" permission set   
+2) Setup a custom Lightning Page and drop the custom Lightning component onto the page.  
+3) Create a new permission set that grants users access to all of the following:  
+*     The Crew Management tab you made in step 2 
+*     FSL.CrewManagement Visualforce page  
+*     FSL.CrewsResourceLightbox Visualforce page  
+*     FSL.CrewsSaLightbox Visualforce page  
+*     FSL.CrewsWorkorderLightbox Visualforce page  
+*     FSL.CrewsWorkorderLineItemLightbox Visualforce page  
+*     FSL.CrewManagement Apex class  
