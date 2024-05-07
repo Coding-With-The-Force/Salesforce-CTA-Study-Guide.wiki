@@ -24,6 +24,9 @@ After purchasing Field Service Lightning and enabling it in Salesforce (via Setu
 
 **Service Territory Resource** - This object is a junction object between service territory and service resource. It exists because a service resource can work in multiple service territories at once in some instances.  
 
+**Service Appointment** - This represents an appointment scheduled with a service resource to complete a job.
+  
+
 **Work Type** - This object is used to define a work type which can then be assigned to work orders and work order line items to ensure that we match the right service resource to the work order. Work Types have Skill records associated to them to define the skills needed to get a work order done right. These essentially act as a template for common jobs.  
 
 **Skill** - This represents a skill that a service resource has or that is required for a work order to be completed. **Note:** You can only create skills in the Field Service Admin Guided Setup, or via SF Classic and you cannot delete skills after you have created them!   
