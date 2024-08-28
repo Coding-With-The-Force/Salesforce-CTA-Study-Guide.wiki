@@ -8,6 +8,7 @@
 
 ### Payment Processing Managed Packages
 
+Chargent - https://appfrontier.com/documentation
 
 ***
 
