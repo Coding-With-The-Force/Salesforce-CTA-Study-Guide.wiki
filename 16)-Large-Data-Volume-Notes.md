@@ -38,22 +38,28 @@ And skinny tables can only contain the following field types:
 
 ***
 
-### Custom Indexes  
+### Standard and Custom Indexes  
 
+Understanding how both standard and custom indexes work is important, especially when it comes to LDV. There is an excellent SF Help article that goes all of the details you'll need to understand for your CTA Board here: [Standard and Custom Index Docs](https://developer.salesforce.com/docs/atlas.en-us.salesforce_large_data_volumes_bp.meta/salesforce_large_data_volumes_bp/ldv_deployments_infrastructure_indexes.htm)
 
 
 ***
 
 ### Account Skew  
 
+Account Skew is a huge potential issue in many LDV scenarios. Having more than 10k records associated with a single account can cause record locking and sharing issues, so you need to know that it exists and how to avoid it when approaching LDV in your CTA Scenarios. Here is a good Salesforce dev blog post covering what Account Skew is and how to potentially avoid it: [Account Data Skew Post](https://developer.salesforce.com/blogs/engineering/2012/04/avoid-account-data-skew-for-peak-performance)
 
 
 ***
 
 ### Owner Skew  
 
+Ownership data skew is similar to account data skew in that, if you have more than 10k records associated to a single user in your Salesforce system you are likely to run into performance problems specifically around sharing calculations. For instance, if a user owns 10k records and moves from one role in the role hierarchy to another, the sharing recalculations for those records will likely take much longer than normal.
 
+You can find more details on ownership skew and how to avoid it here in this SF Help Doc: [How to avoid ownership skew](https://developer.salesforce.com/docs/atlas.en-us.draes.meta/draes/draes_group_membership_data_skew.htm) 
 
 ***
 
 ### Data Warehouses
+
+If you have enormous amounts of data constantly being added to a particular object (or objects) in Salesforce, you may want to consider implementing an archival process for that data when it becomes irrelevant to the current system, but important to maintain for historical purposes. In these instances you'll want to make sure to point out that you will work with the data steward and data custodians that are part of your governance board to come up with an archival schedule for these LDV objects. You can read more about what data warehouses are and when you might want to implement them in a scenario here: [Data Warehouse Info](https://developer.salesforce.com/docs/atlas.en-us.draes.meta/draes/draes_group_membership_data_skew.htm)
