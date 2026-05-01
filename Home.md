@@ -1,3 +1,11 @@
+# IMPORTANT CHANGE AS OF 5/1/2026 BELOW, PLEASE READ !!
+
+As of 5/1/2026 I have created and am now upkeeping a GitHub Pages site as opposed to this wiki. It is significantly better and easier to navigate. You can find the github pages site here: <a href="https://coding-with-the-force.github.io/Salesforce-CTA-Study-Guide/#table-of-contents" target="_blank"> Link to the new and improved GitHub Pages site</a>     
+
+Old wiki is below if you are interested, but it is currently very outdated. I will try to update this wiki as well once I finish updating all the github pages markdown files.    
+
+----
+
 ### What is this wiki?
 
 THIS IS CURRENTLY STILL VERY MUCH A WORK IN PROGRESS AND WILL BE FOR MANY MONTHS!
